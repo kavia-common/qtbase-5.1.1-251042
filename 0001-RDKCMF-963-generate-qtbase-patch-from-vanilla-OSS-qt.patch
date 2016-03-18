@@ -1,6 +1,6 @@
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/configure qtbase-5.1.1-patched/configure
---- qtbase-5.1.1-unpatched/configure	2016-01-27 12:36:23.135449523 +0000
-+++ qtbase-5.1.1-patched/configure	2016-01-27 12:19:02.852570875 +0000
+--- qtbase-5.1.1-unpatched/configure	2016-03-18 11:16:22.156377000 +0000
++++ qtbase-5.1.1-patched/configure	2016-03-18 11:13:45.308377000 +0000
 @@ -2277,6 +2277,7 @@
              UNKNOWN_OPT=yes
          fi
@@ -63,8 +63,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
    XQMAKESPEC="$relpath/mkspecs/${XPLATFORM}"
  fi
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/gestures/imagegestures/main.cpp qtbase-5.1.1-patched/examples/gestures/imagegestures/main.cpp
---- qtbase-5.1.1-unpatched/examples/gestures/imagegestures/main.cpp	2016-01-27 12:36:27.051354959 +0000
-+++ qtbase-5.1.1-patched/examples/gestures/imagegestures/main.cpp	2016-01-27 12:19:09.320414686 +0000
+--- qtbase-5.1.1-unpatched/examples/gestures/imagegestures/main.cpp	2016-03-18 11:16:22.220377000 +0000
++++ qtbase-5.1.1-patched/examples/gestures/imagegestures/main.cpp	2016-03-18 11:13:45.860377000 +0000
 @@ -51,8 +51,12 @@
  
      if (QApplication::arguments().size() > 1)
@@ -79,8 +79,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      return app.exec();
  }
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/ipc/sharedmemory/dialog.cpp qtbase-5.1.1-patched/examples/ipc/sharedmemory/dialog.cpp
---- qtbase-5.1.1-unpatched/examples/ipc/sharedmemory/dialog.cpp	2016-01-27 12:36:27.331348198 +0000
-+++ qtbase-5.1.1-patched/examples/ipc/sharedmemory/dialog.cpp	2016-01-27 12:19:09.804402998 +0000
+--- qtbase-5.1.1-unpatched/examples/ipc/sharedmemory/dialog.cpp	2016-03-18 11:16:22.220377000 +0000
++++ qtbase-5.1.1-patched/examples/ipc/sharedmemory/dialog.cpp	2016-03-18 11:13:45.900377000 +0000
 @@ -105,6 +105,9 @@
  //! [1]
  void Dialog::loadFromFile()
@@ -102,8 +102,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [2]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/network/torrent/addtorrentdialog.cpp qtbase-5.1.1-patched/examples/network/torrent/addtorrentdialog.cpp
---- qtbase-5.1.1-unpatched/examples/network/torrent/addtorrentdialog.cpp	2016-01-27 12:36:28.451321152 +0000
-+++ qtbase-5.1.1-patched/examples/network/torrent/addtorrentdialog.cpp	2016-01-27 12:19:11.588359918 +0000
+--- qtbase-5.1.1-unpatched/examples/network/torrent/addtorrentdialog.cpp	2016-03-18 11:16:22.232377000 +0000
++++ qtbase-5.1.1-patched/examples/network/torrent/addtorrentdialog.cpp	2016-03-18 11:13:46.072377000 +0000
 @@ -78,6 +78,9 @@
  
  void AddTorrentDialog::selectTorrent()
@@ -142,8 +142,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void AddTorrentDialog::enableOkButton()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/network/torrent/mainwindow.cpp qtbase-5.1.1-patched/examples/network/torrent/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/network/torrent/mainwindow.cpp	2016-01-27 12:36:28.627316902 +0000
-+++ qtbase-5.1.1-patched/examples/network/torrent/mainwindow.cpp	2016-01-27 12:19:11.848353640 +0000
+--- qtbase-5.1.1-unpatched/examples/network/torrent/mainwindow.cpp	2016-03-18 11:16:22.232377000 +0000
++++ qtbase-5.1.1-patched/examples/network/torrent/mainwindow.cpp	2016-03-18 11:13:46.096377000 +0000
 @@ -263,6 +263,9 @@
  
  bool MainWindow::addTorrent()
@@ -167,8 +167,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::removeTorrent()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/qtconcurrent/imagescaling/imagescaling.cpp qtbase-5.1.1-patched/examples/qtconcurrent/imagescaling/imagescaling.cpp
---- qtbase-5.1.1-unpatched/examples/qtconcurrent/imagescaling/imagescaling.cpp	2016-01-27 12:36:30.031282998 +0000
-+++ qtbase-5.1.1-patched/examples/qtconcurrent/imagescaling/imagescaling.cpp	2016-01-27 12:19:13.972302350 +0000
+--- qtbase-5.1.1-unpatched/examples/qtconcurrent/imagescaling/imagescaling.cpp	2016-03-18 11:16:22.248377000 +0000
++++ qtbase-5.1.1-patched/examples/qtconcurrent/imagescaling/imagescaling.cpp	2016-03-18 11:13:46.292377000 +0000
 @@ -94,6 +94,9 @@
  
  void Images::open()
@@ -190,8 +190,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void Images::showImage(int num)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/touch/fingerpaint/mainwindow.cpp qtbase-5.1.1-patched/examples/touch/fingerpaint/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/touch/fingerpaint/mainwindow.cpp	2016-01-27 12:36:31.539246583 +0000
-+++ qtbase-5.1.1-patched/examples/touch/fingerpaint/mainwindow.cpp	2016-01-27 12:19:16.172249224 +0000
+--- qtbase-5.1.1-unpatched/examples/touch/fingerpaint/mainwindow.cpp	2016-03-18 11:16:22.264377000 +0000
++++ qtbase-5.1.1-patched/examples/touch/fingerpaint/mainwindow.cpp	2016-03-18 11:13:46.500377000 +0000
 @@ -73,12 +73,18 @@
  void MainWindow::open()
  //! [3] //! [4]
@@ -233,8 +233,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  }
  //! [20]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/desktop/screenshot/screenshot.cpp qtbase-5.1.1-patched/examples/widgets/desktop/screenshot/screenshot.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/desktop/screenshot/screenshot.cpp	2016-01-27 12:36:35.039162065 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/desktop/screenshot/screenshot.cpp	2016-01-27 12:19:21.324124813 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/desktop/screenshot/screenshot.cpp	2016-03-18 11:16:22.292377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/desktop/screenshot/screenshot.cpp	2016-03-18 11:13:47.024377000 +0000
 @@ -91,6 +91,9 @@
  //! [3]
  void Screenshot::saveScreenshot()
@@ -256,8 +256,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [3]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/dialogs/findfiles/window.cpp qtbase-5.1.1-patched/examples/widgets/dialogs/findfiles/window.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/dialogs/findfiles/window.cpp	2016-01-27 12:36:35.367154145 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/dialogs/findfiles/window.cpp	2016-01-27 12:19:21.872111580 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/dialogs/findfiles/window.cpp	2016-03-18 11:16:22.296377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/dialogs/findfiles/window.cpp	2016-03-18 11:13:47.076377000 +0000
 @@ -83,6 +83,9 @@
  //! [2]
  void Window::browse()
@@ -279,8 +279,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [2]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/dialogs/standarddialogs/dialog.cpp qtbase-5.1.1-patched/examples/widgets/dialogs/standarddialogs/dialog.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/dialogs/standarddialogs/dialog.cpp	2016-01-27 12:36:35.475151537 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/dialogs/standarddialogs/dialog.cpp	2016-01-27 12:19:22.044107427 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/dialogs/standarddialogs/dialog.cpp	2016-03-18 11:16:22.296377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/dialogs/standarddialogs/dialog.cpp	2016-03-18 11:13:47.092377000 +0000
 @@ -249,6 +249,8 @@
      layout->addWidget(saveFileNameButton, 3, 0);
      layout->addWidget(saveFileNameLabel, 3, 1);
@@ -369,8 +369,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void Dialog::criticalMessage()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/draganddrop/puzzle/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/draganddrop/puzzle/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/draganddrop/puzzle/mainwindow.cpp	2016-01-27 12:36:37.475103241 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/draganddrop/puzzle/mainwindow.cpp	2016-01-27 12:19:25.120033148 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/draganddrop/puzzle/mainwindow.cpp	2016-03-18 11:16:22.324377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/draganddrop/puzzle/mainwindow.cpp	2016-03-18 11:13:47.400377000 +0000
 @@ -57,6 +57,9 @@
  
  void MainWindow::openImage(const QString &path)
@@ -392,8 +392,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::setCompleted()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/itemviews/addressbook/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/itemviews/addressbook/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/itemviews/addressbook/mainwindow.cpp	2016-01-27 12:36:39.235060740 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/itemviews/addressbook/mainwindow.cpp	2016-01-27 12:19:28.091961380 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/itemviews/addressbook/mainwindow.cpp	2016-03-18 11:16:22.344377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/itemviews/addressbook/mainwindow.cpp	2016-03-18 11:13:47.676377000 +0000
 @@ -101,18 +101,30 @@
  //! [2]
  void MainWindow::openFile()
@@ -426,8 +426,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [3]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/itemviews/chart/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/itemviews/chart/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/itemviews/chart/mainwindow.cpp	2016-01-27 12:36:39.335058326 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/itemviews/chart/mainwindow.cpp	2016-01-27 12:19:28.271957033 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/itemviews/chart/mainwindow.cpp	2016-03-18 11:16:22.344377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/itemviews/chart/mainwindow.cpp	2016-03-18 11:13:47.692377000 +0000
 @@ -101,6 +101,9 @@
  
  void MainWindow::openFile(const QString &path)
@@ -464,8 +464,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +// COMCAST MODIFICATION END [disabling filechooser functionality]
  }
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/itemviews/pixelator/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/itemviews/pixelator/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/itemviews/pixelator/mainwindow.cpp	2016-01-27 12:36:39.847045961 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/itemviews/pixelator/mainwindow.cpp	2016-01-27 12:19:29.079937522 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/itemviews/pixelator/mainwindow.cpp	2016-03-18 11:16:22.348377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/itemviews/pixelator/mainwindow.cpp	2016-03-18 11:13:47.772377000 +0000
 @@ -129,11 +129,17 @@
  
  void MainWindow::chooseImage()
@@ -485,8 +485,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::openImage(const QString &fileName)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/itemviews/puzzle/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/itemviews/puzzle/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/itemviews/puzzle/mainwindow.cpp	2016-01-27 12:36:39.899044706 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/itemviews/puzzle/mainwindow.cpp	2016-01-27 12:19:29.163935493 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/itemviews/puzzle/mainwindow.cpp	2016-03-18 11:16:22.348377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/itemviews/puzzle/mainwindow.cpp	2016-03-18 11:13:47.780377000 +0000
 @@ -59,6 +59,9 @@
  
  void MainWindow::openImage(const QString &path)
@@ -508,8 +508,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::setCompleted()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/itemviews/simpledommodel/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/itemviews/simpledommodel/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/itemviews/simpledommodel/mainwindow.cpp	2016-01-27 12:36:40.007042098 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/itemviews/simpledommodel/mainwindow.cpp	2016-01-27 12:19:29.307932016 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/itemviews/simpledommodel/mainwindow.cpp	2016-03-18 11:16:22.348377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/itemviews/simpledommodel/mainwindow.cpp	2016-03-18 11:13:47.796377000 +0000
 @@ -62,6 +62,9 @@
  
  void MainWindow::openFile()
@@ -529,8 +529,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +// COMCAST MODIFICATION END [disabling filechooser functionality]
  }
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/mainwindows/application/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/mainwindows/application/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/application/mainwindow.cpp	2016-01-27 12:36:40.583028188 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/mainwindows/application/mainwindow.cpp	2016-01-27 12:19:30.171911152 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/application/mainwindow.cpp	2016-03-18 11:16:22.352377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/mainwindows/application/mainwindow.cpp	2016-03-18 11:13:47.888377000 +0000
 @@ -94,11 +94,17 @@
  void MainWindow::open()
  //! [7] //! [8]
@@ -570,8 +570,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [12]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/mainwindows/dockwidgets/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/mainwindows/dockwidgets/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/dockwidgets/mainwindow.cpp	2016-01-27 12:36:40.655026450 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/mainwindows/dockwidgets/mainwindow.cpp	2016-01-27 12:19:30.295908157 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/dockwidgets/mainwindow.cpp	2016-03-18 11:16:22.352377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/mainwindows/dockwidgets/mainwindow.cpp	2016-03-18 11:13:47.896377000 +0000
 @@ -135,6 +135,9 @@
  //! [4]
  void MainWindow::save()
@@ -593,8 +593,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [4]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/mainwindows/mainwindow/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/mainwindows/mainwindow/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/mainwindow/mainwindow.cpp	2016-01-27 12:36:40.699025388 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/mainwindows/mainwindow/mainwindow.cpp	2016-01-27 12:19:30.371906323 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/mainwindow/mainwindow.cpp	2016-03-18 11:16:22.356377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/mainwindows/mainwindow/mainwindow.cpp	2016-03-18 11:13:47.904377000 +0000
 @@ -188,6 +188,9 @@
  
  void MainWindow::saveLayout()
@@ -633,8 +633,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  QAction *addAction(QMenu *menu, const QString &text, QActionGroup *group, QSignalMapper *mapper,
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/mainwindows/mdi/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/mainwindows/mdi/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/mdi/mainwindow.cpp	2016-01-27 12:36:40.851021717 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/mainwindows/mdi/mainwindow.cpp	2016-01-27 12:19:30.587901107 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/mdi/mainwindow.cpp	2016-03-18 11:16:22.356377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/mainwindows/mdi/mainwindow.cpp	2016-03-18 11:13:47.928377000 +0000
 @@ -87,6 +87,9 @@
  
  void MainWindow::open()
@@ -656,8 +656,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::save()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/mainwindows/mdi/mdichild.cpp qtbase-5.1.1-patched/examples/widgets/mainwindows/mdi/mdichild.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/mdi/mdichild.cpp	2016-01-27 12:36:40.891020751 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/mainwindows/mdi/mdichild.cpp	2016-01-27 12:19:30.639899851 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/mdi/mdichild.cpp	2016-03-18 11:16:22.356377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/mainwindows/mdi/mdichild.cpp	2016-03-18 11:13:47.932377000 +0000
 @@ -95,12 +95,20 @@
  
  bool MdiChild::saveAs()
@@ -680,8 +680,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  bool MdiChild::saveFile(const QString &fileName)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/mainwindows/recentfiles/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/mainwindows/recentfiles/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/recentfiles/mainwindow.cpp	2016-01-27 12:36:40.947019399 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/mainwindows/recentfiles/mainwindow.cpp	2016-01-27 12:19:30.727897726 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/recentfiles/mainwindow.cpp	2016-03-18 11:16:22.356377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/mainwindows/recentfiles/mainwindow.cpp	2016-03-18 11:13:47.940377000 +0000
 @@ -65,9 +65,15 @@
  
  void MainWindow::open()
@@ -717,8 +717,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::openRecentFile()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/mainwindows/sdi/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/mainwindows/sdi/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/sdi/mainwindow.cpp	2016-01-27 12:36:41.023017564 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/mainwindows/sdi/mainwindow.cpp	2016-01-27 12:19:30.855894635 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/mainwindows/sdi/mainwindow.cpp	2016-03-18 11:16:22.356377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/mainwindows/sdi/mainwindow.cpp	2016-03-18 11:13:47.952377000 +0000
 @@ -73,6 +73,9 @@
  
  void MainWindow::open()
@@ -761,8 +761,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::about()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/painting/imagecomposition/imagecomposer.cpp qtbase-5.1.1-patched/examples/widgets/painting/imagecomposition/imagecomposer.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/painting/imagecomposition/imagecomposer.cpp	2016-01-27 12:36:41.463006938 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/painting/imagecomposition/imagecomposer.cpp	2016-01-27 12:19:31.527878407 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/painting/imagecomposition/imagecomposer.cpp	2016-03-18 11:16:22.360377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/painting/imagecomposition/imagecomposer.cpp	2016-03-18 11:13:48.020377000 +0000
 @@ -161,9 +161,15 @@
  void ImageComposer::chooseImage(const QString &title, QImage *image,
                                  QToolButton *button)
@@ -780,8 +780,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [10]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/richtext/syntaxhighlighter/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/richtext/syntaxhighlighter/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/richtext/syntaxhighlighter/mainwindow.cpp	2016-01-27 12:36:42.210988876 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/richtext/syntaxhighlighter/mainwindow.cpp	2016-01-27 12:19:32.675850685 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/richtext/syntaxhighlighter/mainwindow.cpp	2016-03-18 11:16:22.368377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/richtext/syntaxhighlighter/mainwindow.cpp	2016-03-18 11:13:48.136377000 +0000
 @@ -71,6 +71,9 @@
  
  void MainWindow::openFile(const QString &path)
@@ -803,8 +803,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  //! [1]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/richtext/textedit/textedit.cpp qtbase-5.1.1-patched/examples/widgets/richtext/textedit/textedit.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/richtext/textedit/textedit.cpp	2016-01-27 12:36:42.570980182 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/richtext/textedit/textedit.cpp	2016-01-27 12:19:33.203837935 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/richtext/textedit/textedit.cpp	2016-03-18 11:16:22.368377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/richtext/textedit/textedit.cpp	2016-03-18 11:13:48.192377000 +0000
 @@ -475,10 +475,14 @@
  
  void TextEdit::fileOpen()
@@ -863,8 +863,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  }
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/tools/codecs/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/tools/codecs/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/tools/codecs/mainwindow.cpp	2016-01-27 12:36:42.862973131 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/tools/codecs/mainwindow.cpp	2016-01-27 12:19:33.647827213 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/tools/codecs/mainwindow.cpp	2016-03-18 11:16:22.372377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/tools/codecs/mainwindow.cpp	2016-03-18 11:13:48.232377000 +0000
 @@ -63,6 +63,9 @@
  
  void MainWindow::open()
@@ -903,8 +903,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::about()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/tools/plugandpaint/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/tools/plugandpaint/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/tools/plugandpaint/mainwindow.cpp	2016-01-27 12:36:43.422959608 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/tools/plugandpaint/mainwindow.cpp	2016-01-27 12:19:34.531805867 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/tools/plugandpaint/mainwindow.cpp	2016-03-18 11:16:22.376377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/tools/plugandpaint/mainwindow.cpp	2016-03-18 11:13:48.320377000 +0000
 @@ -80,6 +80,9 @@
  
  void MainWindow::open()
@@ -945,8 +945,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::brushColor()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/tools/settingseditor/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/tools/settingseditor/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/tools/settingseditor/mainwindow.cpp	2016-01-27 12:36:43.642954296 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/tools/settingseditor/mainwindow.cpp	2016-01-27 12:19:34.855798043 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/tools/settingseditor/mainwindow.cpp	2016-03-18 11:16:22.376377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/tools/settingseditor/mainwindow.cpp	2016-03-18 11:13:48.352377000 +0000
 @@ -78,6 +78,9 @@
  
  void MainWindow::openIniFile()
@@ -985,8 +985,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::openRegistryPath()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/tools/undo/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/tools/undo/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/tools/undo/mainwindow.cpp	2016-01-27 12:36:44.046944540 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/tools/undo/mainwindow.cpp	2016-01-27 12:19:35.431784134 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/tools/undo/mainwindow.cpp	2016-03-18 11:16:22.380377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/tools/undo/mainwindow.cpp	2016-03-18 11:13:48.412377000 +0000
 @@ -150,6 +150,9 @@
  
  void MainWindow::openDocument()
@@ -1028,8 +1028,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::closeDocument()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook/part6/addressbook.cpp qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook/part6/addressbook.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook/part6/addressbook.cpp	2016-01-27 12:36:44.682929182 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook/part6/addressbook.cpp	2016-01-27 12:19:36.391760951 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook/part6/addressbook.cpp	2016-03-18 11:16:22.384377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook/part6/addressbook.cpp	2016-03-18 11:13:48.516377000 +0000
 @@ -325,6 +325,9 @@
  //! [saveToFile() function part1]
  void AddressBook::saveToFile()
@@ -1069,8 +1069,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  }
  //! [loadFromFile() function part3]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook/part7/addressbook.cpp qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook/part7/addressbook.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook/part7/addressbook.cpp	2016-01-27 12:36:44.734927926 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook/part7/addressbook.cpp	2016-01-27 12:19:36.455759406 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook/part7/addressbook.cpp	2016-03-18 11:16:22.384377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook/part7/addressbook.cpp	2016-03-18 11:13:48.524377000 +0000
 @@ -328,6 +328,9 @@
  
  void AddressBook::saveToFile()
@@ -1126,8 +1126,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  }
  //! [export function part4]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook-fr/part6/addressbook.cpp qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook-fr/part6/addressbook.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook-fr/part6/addressbook.cpp	2016-01-27 12:36:44.382936426 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook-fr/part6/addressbook.cpp	2016-01-27 12:19:35.943771770 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook-fr/part6/addressbook.cpp	2016-03-18 11:16:22.380377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook-fr/part6/addressbook.cpp	2016-03-18 11:13:48.468377000 +0000
 @@ -325,6 +325,9 @@
  //! [saveToFile() function part1]
  void AddressBook::saveToFile()
@@ -1167,8 +1167,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  }
  //! [loadFromFile() function part3]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook-fr/part7/addressbook.cpp qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook-fr/part7/addressbook.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook-fr/part7/addressbook.cpp	2016-01-27 12:36:44.438935074 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook-fr/part7/addressbook.cpp	2016-01-27 12:19:36.019769934 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/tutorials/addressbook-fr/part7/addressbook.cpp	2016-03-18 11:16:22.380377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/tutorials/addressbook-fr/part7/addressbook.cpp	2016-03-18 11:13:48.476377000 +0000
 @@ -328,6 +328,9 @@
  
  void AddressBook::saveToFile()
@@ -1224,8 +1224,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  }
  //! [export function part4]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/tutorials/gettingStarted/gsQt/part5/main.cpp qtbase-5.1.1-patched/examples/widgets/tutorials/gettingStarted/gsQt/part5/main.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/tutorials/gettingStarted/gsQt/part5/main.cpp	2016-01-27 12:36:44.878924449 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/tutorials/gettingStarted/gsQt/part5/main.cpp	2016-01-27 12:19:36.659754480 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/tutorials/gettingStarted/gsQt/part5/main.cpp	2016-03-18 11:16:22.384377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/tutorials/gettingStarted/gsQt/part5/main.cpp	2016-03-18 11:13:48.544377000 +0000
 @@ -86,6 +86,9 @@
  
  void Notepad::open()
@@ -1264,8 +1264,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  int main(int argc, char **argv)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/widgets/icons/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/widgets/icons/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/widgets/icons/mainwindow.cpp	2016-01-27 12:36:45.906899625 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/widgets/icons/mainwindow.cpp	2016-01-27 12:19:38.207717099 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/widgets/icons/mainwindow.cpp	2016-03-18 11:16:22.392377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/widgets/icons/mainwindow.cpp	2016-03-18 11:13:48.708377000 +0000
 @@ -196,6 +196,9 @@
  //! [12]
  void MainWindow::addImages()
@@ -1287,8 +1287,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [19]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/widgets/imageviewer/imageviewer.cpp qtbase-5.1.1-patched/examples/widgets/widgets/imageviewer/imageviewer.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/widgets/imageviewer/imageviewer.cpp	2016-01-27 12:36:45.922899238 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/widgets/imageviewer/imageviewer.cpp	2016-01-27 12:19:38.231716519 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/widgets/imageviewer/imageviewer.cpp	2016-03-18 11:16:22.392377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/widgets/imageviewer/imageviewer.cpp	2016-03-18 11:13:48.712377000 +0000
 @@ -70,6 +70,9 @@
  void ImageViewer::open()
  //! [1] //! [2]
@@ -1310,8 +1310,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [4]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/widgets/movie/movieplayer.cpp qtbase-5.1.1-patched/examples/widgets/widgets/movie/movieplayer.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/widgets/movie/movieplayer.cpp	2016-01-27 12:36:46.042896341 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/widgets/movie/movieplayer.cpp	2016-01-27 12:19:38.407712269 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/widgets/movie/movieplayer.cpp	2016-03-18 11:16:22.392377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/widgets/movie/movieplayer.cpp	2016-03-18 11:13:48.732377000 +0000
 @@ -82,10 +82,16 @@
  
  void MoviePlayer::open()
@@ -1330,8 +1330,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MoviePlayer::openFile(const QString &fileName)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/widgets/scribble/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/widgets/scribble/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/widgets/scribble/mainwindow.cpp	2016-01-27 12:36:46.070895664 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/widgets/scribble/mainwindow.cpp	2016-01-27 12:19:38.455711110 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/widgets/scribble/mainwindow.cpp	2016-03-18 11:16:22.392377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/widgets/scribble/mainwindow.cpp	2016-03-18 11:13:48.736377000 +0000
 @@ -73,12 +73,18 @@
  void MainWindow::open()
  //! [3] //! [4]
@@ -1373,8 +1373,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  }
  //! [20]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/widgets/widgets/tablet/mainwindow.cpp qtbase-5.1.1-patched/examples/widgets/widgets/tablet/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/widgets/widgets/tablet/mainwindow.cpp	2016-01-27 12:36:46.662881369 +0000
-+++ qtbase-5.1.1-patched/examples/widgets/widgets/tablet/mainwindow.cpp	2016-01-27 12:19:39.359689280 +0000
+--- qtbase-5.1.1-unpatched/examples/widgets/widgets/tablet/mainwindow.cpp	2016-03-18 11:16:22.396377000 +0000
++++ qtbase-5.1.1-patched/examples/widgets/widgets/tablet/mainwindow.cpp	2016-03-18 11:13:48.832377000 +0000
 @@ -114,6 +114,9 @@
  //! [5]
  void MainWindow::saveAct()
@@ -1414,8 +1414,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  //! [6]
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/xml/dombookmarks/mainwindow.cpp qtbase-5.1.1-patched/examples/xml/dombookmarks/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/xml/dombookmarks/mainwindow.cpp	2016-01-27 12:36:47.178868909 +0000
-+++ qtbase-5.1.1-patched/examples/xml/dombookmarks/mainwindow.cpp	2016-01-27 12:19:40.127670734 +0000
+--- qtbase-5.1.1-unpatched/examples/xml/dombookmarks/mainwindow.cpp	2016-03-18 11:16:22.400377000 +0000
++++ qtbase-5.1.1-patched/examples/xml/dombookmarks/mainwindow.cpp	2016-03-18 11:13:48.904377000 +0000
 @@ -59,6 +59,9 @@
  
  void MainWindow::open()
@@ -1454,8 +1454,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::about()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/xml/saxbookmarks/mainwindow.cpp qtbase-5.1.1-patched/examples/xml/saxbookmarks/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/xml/saxbookmarks/mainwindow.cpp	2016-01-27 12:36:47.362864465 +0000
-+++ qtbase-5.1.1-patched/examples/xml/saxbookmarks/mainwindow.cpp	2016-01-27 12:19:40.367664939 +0000
+--- qtbase-5.1.1-unpatched/examples/xml/saxbookmarks/mainwindow.cpp	2016-03-18 11:16:22.404377000 +0000
++++ qtbase-5.1.1-patched/examples/xml/saxbookmarks/mainwindow.cpp	2016-03-18 11:13:48.928377000 +0000
 @@ -65,6 +65,9 @@
  
  void MainWindow::open()
@@ -1494,8 +1494,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void MainWindow::about()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/examples/xml/streambookmarks/mainwindow.cpp qtbase-5.1.1-patched/examples/xml/streambookmarks/mainwindow.cpp
---- qtbase-5.1.1-unpatched/examples/xml/streambookmarks/mainwindow.cpp	2016-01-27 12:36:47.442862533 +0000
-+++ qtbase-5.1.1-patched/examples/xml/streambookmarks/mainwindow.cpp	2016-01-27 12:19:40.495661848 +0000
+--- qtbase-5.1.1-unpatched/examples/xml/streambookmarks/mainwindow.cpp	2016-03-18 11:16:22.404377000 +0000
++++ qtbase-5.1.1-patched/examples/xml/streambookmarks/mainwindow.cpp	2016-03-18 11:13:48.940377000 +0000
 @@ -68,6 +68,9 @@
  //! [1]
  void MainWindow::open()
@@ -1537,7 +1537,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/default/qmake.conf qtbase-5.1.1-patched/mkspecs/default/qmake.conf
 --- qtbase-5.1.1-unpatched/mkspecs/default/qmake.conf	1970-01-01 01:00:00.000000000 +0100
-+++ qtbase-5.1.1-patched/mkspecs/default/qmake.conf	2016-01-27 12:20:08.438987057 +0000
++++ qtbase-5.1.1-patched/mkspecs/default/qmake.conf	2016-03-18 11:13:51.568377000 +0000
 @@ -0,0 +1,36 @@
 +#COMCAST MODIFICATION BEGIN [PLATFORM]
 +#
@@ -1577,14 +1577,14 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +#COMCAST MODIFICATION END [PLATFORM]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/default/qplatformdefs.h qtbase-5.1.1-patched/mkspecs/default/qplatformdefs.h
 --- qtbase-5.1.1-unpatched/mkspecs/default/qplatformdefs.h	1970-01-01 01:00:00.000000000 +0100
-+++ qtbase-5.1.1-patched/mkspecs/default/qplatformdefs.h	2016-01-27 12:20:08.450986767 +0000
++++ qtbase-5.1.1-patched/mkspecs/default/qplatformdefs.h	2016-03-18 11:13:51.568377000 +0000
 @@ -0,0 +1,3 @@
 +//COMCAST MODIFICATION BEGIN [PLATFORM]
 +#include "../../linux-g++/qplatformdefs.h"
 +//COMCAST MODIFICATION END [PLATFORM]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/devices/linux-rdk-g++/qmake.conf qtbase-5.1.1-patched/mkspecs/devices/linux-rdk-g++/qmake.conf
 --- qtbase-5.1.1-unpatched/mkspecs/devices/linux-rdk-g++/qmake.conf	1970-01-01 01:00:00.000000000 +0100
-+++ qtbase-5.1.1-patched/mkspecs/devices/linux-rdk-g++/qmake.conf	2016-01-27 12:20:08.914975562 +0000
++++ qtbase-5.1.1-patched/mkspecs/devices/linux-rdk-g++/qmake.conf	2016-03-18 11:13:51.608377000 +0000
 @@ -0,0 +1,36 @@
 +#COMCAST MODIFICATION BEGIN [PLATFORM]
 +#
@@ -1625,14 +1625,14 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 \ No newline at end of file
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/devices/linux-rdk-g++/qplatformdefs.h qtbase-5.1.1-patched/mkspecs/devices/linux-rdk-g++/qplatformdefs.h
 --- qtbase-5.1.1-unpatched/mkspecs/devices/linux-rdk-g++/qplatformdefs.h	1970-01-01 01:00:00.000000000 +0100
-+++ qtbase-5.1.1-patched/mkspecs/devices/linux-rdk-g++/qplatformdefs.h	2016-01-27 12:20:08.930975176 +0000
++++ qtbase-5.1.1-patched/mkspecs/devices/linux-rdk-g++/qplatformdefs.h	2016-03-18 11:13:51.608377000 +0000
 @@ -0,0 +1,3 @@
 +//COMCAST MODIFICATION BEGIN [PLATFORM]
 +#include "../../linux-g++/qplatformdefs.h"
 +//COMCAST MODIFICATION END [PLATFORM]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/features/default_post.prf qtbase-5.1.1-patched/mkspecs/features/default_post.prf
---- qtbase-5.1.1-unpatched/mkspecs/features/default_post.prf	2016-01-27 12:37:07.066388653 +0000
-+++ qtbase-5.1.1-patched/mkspecs/features/default_post.prf	2016-01-27 12:20:09.330965516 +0000
+--- qtbase-5.1.1-unpatched/mkspecs/features/default_post.prf	2016-03-18 11:16:22.544377000 +0000
++++ qtbase-5.1.1-patched/mkspecs/features/default_post.prf	2016-03-18 11:13:51.640377000 +0000
 @@ -1,24 +1,37 @@
  # This file is loaded by qmake right after loading the actual project file.
  
@@ -1675,8 +1675,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  debug {
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/features/default_pre.prf qtbase-5.1.1-patched/mkspecs/features/default_pre.prf
---- qtbase-5.1.1-unpatched/mkspecs/features/default_pre.prf	2016-01-27 12:37:07.070388557 +0000
-+++ qtbase-5.1.1-patched/mkspecs/features/default_pre.prf	2016-01-27 12:20:09.350965033 +0000
+--- qtbase-5.1.1-unpatched/mkspecs/features/default_pre.prf	2016-03-18 11:16:22.544377000 +0000
++++ qtbase-5.1.1-patched/mkspecs/features/default_pre.prf	2016-03-18 11:13:51.640377000 +0000
 @@ -7,3 +7,7 @@
      lex yacc debug exceptions depend_includepath \
      testcase_targets import_plugins import_qpa_plugin \
@@ -1686,8 +1686,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +load(rdk_platform_pre)
 +#COMCAST MODIFICATION END [PLATFORM]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/features/qt.prf qtbase-5.1.1-patched/mkspecs/features/qt.prf
---- qtbase-5.1.1-unpatched/mkspecs/features/qt.prf	2016-01-27 12:37:07.314382665 +0000
-+++ qtbase-5.1.1-patched/mkspecs/features/qt.prf	2016-01-27 12:20:09.790954409 +0000
+--- qtbase-5.1.1-unpatched/mkspecs/features/qt.prf	2016-03-18 11:16:22.544377000 +0000
++++ qtbase-5.1.1-patched/mkspecs/features/qt.prf	2016-03-18 11:13:51.672377000 +0000
 @@ -1,5 +1,9 @@
  CONFIG *= thread
  
@@ -1700,7 +1700,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
     contains(QT_CONFIG, shared) {
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/features/rdf.prf qtbase-5.1.1-patched/mkspecs/features/rdf.prf
 --- qtbase-5.1.1-unpatched/mkspecs/features/rdf.prf	1970-01-01 01:00:00.000000000 +0100
-+++ qtbase-5.1.1-patched/mkspecs/features/rdf.prf	2016-01-27 12:20:10.018948903 +0000
++++ qtbase-5.1.1-patched/mkspecs/features/rdf.prf	2016-03-18 11:13:51.696377000 +0000
 @@ -0,0 +1,7 @@
 +message(Launching rdf.prf)
 +
@@ -1711,7 +1711,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +message(Leaving rdf.prf)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/features/rdk_platform_config.prf qtbase-5.1.1-patched/mkspecs/features/rdk_platform_config.prf
 --- qtbase-5.1.1-unpatched/mkspecs/features/rdk_platform_config.prf	1970-01-01 01:00:00.000000000 +0100
-+++ qtbase-5.1.1-patched/mkspecs/features/rdk_platform_config.prf	2016-01-27 12:20:10.030948613 +0000
++++ qtbase-5.1.1-patched/mkspecs/features/rdk_platform_config.prf	2016-03-18 11:13:51.700377000 +0000
 @@ -0,0 +1,15 @@
 +#COMCAST MODIFICATION BEGIN [PLATFORM]
 +!isEmpty(_QMAKE_CONF_) {
@@ -1730,7 +1730,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +#COMCAST MODIFICATION END [PLATFORM]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/features/rdk_platform_post.prf qtbase-5.1.1-patched/mkspecs/features/rdk_platform_post.prf
 --- qtbase-5.1.1-unpatched/mkspecs/features/rdk_platform_post.prf	1970-01-01 01:00:00.000000000 +0100
-+++ qtbase-5.1.1-patched/mkspecs/features/rdk_platform_post.prf	2016-01-27 12:20:10.038948419 +0000
++++ qtbase-5.1.1-patched/mkspecs/features/rdk_platform_post.prf	2016-03-18 11:13:51.700377000 +0000
 @@ -0,0 +1,16 @@
 +#COMCAST MODIFICATION BEGIN [PLATFORM]
 +!isEmpty(_PRO_FILE_):!isEmpty(_QMAKE_CONF_) {
@@ -1750,7 +1750,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +#COMCAST MODIFICATION END [PLATFORM]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/features/rdk_platform_pre.prf qtbase-5.1.1-patched/mkspecs/features/rdk_platform_pre.prf
 --- qtbase-5.1.1-unpatched/mkspecs/features/rdk_platform_pre.prf	1970-01-01 01:00:00.000000000 +0100
-+++ qtbase-5.1.1-patched/mkspecs/features/rdk_platform_pre.prf	2016-01-27 12:20:10.050948130 +0000
++++ qtbase-5.1.1-patched/mkspecs/features/rdk_platform_pre.prf	2016-03-18 11:13:51.700377000 +0000
 @@ -0,0 +1,16 @@
 +#COMCAST MODIFICATION BEGIN [PLATFORM]
 +!isEmpty(_PRO_FILE_):!isEmpty(_QMAKE_CONF_) {
@@ -1769,8 +1769,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +}
 +#COMCAST MODIFICATION END [PLATFORM]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/mkspecs/features/spec_post.prf qtbase-5.1.1-patched/mkspecs/features/spec_post.prf
---- qtbase-5.1.1-unpatched/mkspecs/features/spec_post.prf	2016-01-27 12:37:07.506378028 +0000
-+++ qtbase-5.1.1-patched/mkspecs/features/spec_post.prf	2016-01-27 12:20:10.114946585 +0000
+--- qtbase-5.1.1-unpatched/mkspecs/features/spec_post.prf	2016-03-18 11:16:22.548377000 +0000
++++ qtbase-5.1.1-patched/mkspecs/features/spec_post.prf	2016-03-18 11:13:51.708377000 +0000
 @@ -50,3 +50,7 @@
      warning("qmake spec does not announce the compiler family. Guessed $${QMAKE_COMPILER}.")
  }
@@ -1780,8 +1780,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +contains(QT_CONFIG, no-gui): QT -= gui
 +#COMCAST MODIFICATION END [SUPPORT HEADLESS CONFIG]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/.qmake.conf qtbase-5.1.1-patched/.qmake.conf
---- qtbase-5.1.1-unpatched/.qmake.conf	2016-01-27 12:36:21.411491156 +0000
-+++ qtbase-5.1.1-patched/.qmake.conf	2016-01-27 12:18:59.736646120 +0000
+--- qtbase-5.1.1-unpatched/.qmake.conf	2016-03-18 11:16:22.136377000 +0000
++++ qtbase-5.1.1-patched/.qmake.conf	2016-03-18 11:13:45.064377000 +0000
 @@ -1,5 +1,9 @@
  load(qt_build_config)
  CONFIG += qt_example_installs
@@ -1793,8 +1793,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  # In qtbase, all modules follow qglobal.h
  MODULE_VERSION = $$QT_VERSION
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/qtbase.pro qtbase-5.1.1-patched/qtbase.pro
---- qtbase-5.1.1-unpatched/qtbase.pro	2016-01-27 12:37:10.706300754 +0000
-+++ qtbase-5.1.1-patched/qtbase.pro	2016-01-27 12:20:14.206847771 +0000
+--- qtbase-5.1.1-unpatched/qtbase.pro	2016-03-18 11:16:22.576377000 +0000
++++ qtbase-5.1.1-patched/qtbase.pro	2016-03-18 11:13:52.160377000 +0000
 @@ -111,6 +111,22 @@
  mkspecs.files -= $$PWD/mkspecs/modules
  INSTALLS += mkspecs
@@ -1819,8 +1819,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  global_docs.path = $$[QT_INSTALL_DOCS]
  INSTALLS += global_docs
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/corelib/global/qconfig-minimal.h qtbase-5.1.1-patched/src/corelib/global/qconfig-minimal.h
---- qtbase-5.1.1-unpatched/src/corelib/global/qconfig-minimal.h	2016-01-27 12:37:28.501871017 +0000
-+++ qtbase-5.1.1-patched/src/corelib/global/qconfig-minimal.h	2016-01-27 12:20:35.802326271 +0000
+--- qtbase-5.1.1-unpatched/src/corelib/global/qconfig-minimal.h	2016-03-18 11:16:22.836377000 +0000
++++ qtbase-5.1.1-patched/src/corelib/global/qconfig-minimal.h	2016-03-18 11:13:54.768377000 +0000
 @@ -41,10 +41,14 @@
  
  /* Data structures */
@@ -2101,8 +2101,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #ifndef QT_NO_PRINTPREVIEWWIDGET
  #  define QT_NO_PRINTPREVIEWWIDGET
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/corelib/global/qnamespace.h qtbase-5.1.1-patched/src/corelib/global/qnamespace.h
---- qtbase-5.1.1-unpatched/src/corelib/global/qnamespace.h	2016-01-27 12:37:28.673866863 +0000
-+++ qtbase-5.1.1-patched/src/corelib/global/qnamespace.h	2016-01-27 12:20:35.990321731 +0000
+--- qtbase-5.1.1-unpatched/src/corelib/global/qnamespace.h	2016-03-18 11:16:22.840377000 +0000
++++ qtbase-5.1.1-patched/src/corelib/global/qnamespace.h	2016-03-18 11:13:54.788377000 +0000
 @@ -899,7 +899,7 @@
          Key_BrightnessAdjust = 0x010000c2,
          Key_Finance = 0x010000c3,
@@ -2166,8 +2166,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
          Key_Context1 = 0x01100000,
          Key_Context2 = 0x01100001,
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/corelib/itemmodels/qsortfilterproxymodel.cpp qtbase-5.1.1-patched/src/corelib/itemmodels/qsortfilterproxymodel.cpp
---- qtbase-5.1.1-unpatched/src/corelib/itemmodels/qsortfilterproxymodel.cpp	2016-01-27 12:37:29.837838755 +0000
-+++ qtbase-5.1.1-patched/src/corelib/itemmodels/qsortfilterproxymodel.cpp	2016-01-27 12:20:37.390287924 +0000
+--- qtbase-5.1.1-unpatched/src/corelib/itemmodels/qsortfilterproxymodel.cpp	2016-03-18 11:16:22.860377000 +0000
++++ qtbase-5.1.1-patched/src/corelib/itemmodels/qsortfilterproxymodel.cpp	2016-03-18 11:13:54.956377000 +0000
 @@ -1258,7 +1258,10 @@
          }
      }
@@ -2194,8 +2194,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      int pos = rows.count() - 1;
      bool ok = true;
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/corelib/kernel/qcoreapplication.cpp qtbase-5.1.1-patched/src/corelib/kernel/qcoreapplication.cpp
---- qtbase-5.1.1-unpatched/src/corelib/kernel/qcoreapplication.cpp	2016-01-27 12:37:30.101832379 +0000
-+++ qtbase-5.1.1-patched/src/corelib/kernel/qcoreapplication.cpp	2016-01-27 12:20:37.698280486 +0000
+--- qtbase-5.1.1-unpatched/src/corelib/kernel/qcoreapplication.cpp	2016-03-18 11:16:22.864377000 +0000
++++ qtbase-5.1.1-patched/src/corelib/kernel/qcoreapplication.cpp	2016-03-18 11:13:54.996377000 +0000
 @@ -1246,6 +1246,14 @@
      }
  
@@ -2212,8 +2212,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
          // events posted in the receiver's thread
          static_cast<QDeferredDeleteEvent *>(event)->level = data->loopLevel;
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/corelib/kernel/qeventdispatcher_glib.cpp qtbase-5.1.1-patched/src/corelib/kernel/qeventdispatcher_glib.cpp
---- qtbase-5.1.1-unpatched/src/corelib/kernel/qeventdispatcher_glib.cpp	2016-01-27 12:37:30.217829579 +0000
-+++ qtbase-5.1.1-patched/src/corelib/kernel/qeventdispatcher_glib.cpp	2016-01-27 12:20:37.822277492 +0000
+--- qtbase-5.1.1-unpatched/src/corelib/kernel/qeventdispatcher_glib.cpp	2016-03-18 11:16:22.864377000 +0000
++++ qtbase-5.1.1-patched/src/corelib/kernel/qeventdispatcher_glib.cpp	2016-03-18 11:13:55.012377000 +0000
 @@ -513,15 +513,19 @@
  
  void QEventDispatcherGlib::registerTimer(int timerId, int interval, Qt::TimerType timerType, QObject *object)
@@ -2284,8 +2284,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      Q_D(QEventDispatcherGlib);
      return d->timerSource->timerList.unregisterTimers(object);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/corelib/kernel/qeventdispatcher_unix.cpp qtbase-5.1.1-patched/src/corelib/kernel/qeventdispatcher_unix.cpp
---- qtbase-5.1.1-unpatched/src/corelib/kernel/qeventdispatcher_unix.cpp	2016-01-27 12:37:30.237829096 +0000
-+++ qtbase-5.1.1-patched/src/corelib/kernel/qeventdispatcher_unix.cpp	2016-01-27 12:20:37.842277009 +0000
+--- qtbase-5.1.1-unpatched/src/corelib/kernel/qeventdispatcher_unix.cpp	2016-03-18 11:16:22.864377000 +0000
++++ qtbase-5.1.1-patched/src/corelib/kernel/qeventdispatcher_unix.cpp	2016-03-18 11:13:55.012377000 +0000
 @@ -333,15 +333,19 @@
  */
  void QEventDispatcherUNIX::registerTimer(int timerId, int interval, Qt::TimerType timerType, QObject *obj)
@@ -2356,8 +2356,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      Q_D(QEventDispatcherUNIX);
      return d->timerList.unregisterTimers(object);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/corelib/kernel/qobject.cpp qtbase-5.1.1-patched/src/corelib/kernel/qobject.cpp
---- qtbase-5.1.1-unpatched/src/corelib/kernel/qobject.cpp	2016-01-27 12:37:30.481823204 +0000
-+++ qtbase-5.1.1-patched/src/corelib/kernel/qobject.cpp	2016-01-27 12:20:38.138269861 +0000
+--- qtbase-5.1.1-unpatched/src/corelib/kernel/qobject.cpp	2016-03-18 11:16:22.868377000 +0000
++++ qtbase-5.1.1-patched/src/corelib/kernel/qobject.cpp	2016-03-18 11:13:55.048377000 +0000
 @@ -832,6 +832,13 @@
          QObjectPrivate::Connection *node = d->senders;
          while (node) {
@@ -2385,8 +2385,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      }
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/gui/gui.pro qtbase-5.1.1-patched/src/gui/gui.pro
---- qtbase-5.1.1-unpatched/src/gui/gui.pro	2016-01-27 12:37:36.309682469 +0000
-+++ qtbase-5.1.1-patched/src/gui/gui.pro	2016-01-27 12:20:45.006104013 +0000
+--- qtbase-5.1.1-unpatched/src/gui/gui.pro	2016-03-18 11:16:22.948377000 +0000
++++ qtbase-5.1.1-patched/src/gui/gui.pro	2016-03-18 11:13:55.888377000 +0000
 @@ -45,6 +45,12 @@
  
  QMAKE_LIBS += $$QMAKE_LIBS_GUI
@@ -2401,8 +2401,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  win32: CMAKE_WINDOWS_BUILD = True
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/gui/image/qpixmap_blitter.cpp qtbase-5.1.1-patched/src/gui/image/qpixmap_blitter.cpp
---- qtbase-5.1.1-unpatched/src/gui/image/qpixmap_blitter.cpp	2016-01-27 12:37:36.721672521 +0000
-+++ qtbase-5.1.1-patched/src/gui/image/qpixmap_blitter.cpp	2016-01-27 12:20:45.470092808 +0000
+--- qtbase-5.1.1-unpatched/src/gui/image/qpixmap_blitter.cpp	2016-03-18 11:16:22.952377000 +0000
++++ qtbase-5.1.1-patched/src/gui/image/qpixmap_blitter.cpp	2016-03-18 11:13:55.948377000 +0000
 @@ -59,6 +59,9 @@
  QBlittablePlatformPixmap::QBlittablePlatformPixmap()
      : QPlatformPixmap(QPlatformPixmap::PixmapType,BlitterClass)
@@ -2414,8 +2414,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      ,m_rasterOverlay(0), m_unmergedCopy(0)
  #endif //QT_BLITTER_RASTEROVERLAY
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/gui/kernel/qopenglcontext.cpp qtbase-5.1.1-patched/src/gui/kernel/qopenglcontext.cpp
---- qtbase-5.1.1-unpatched/src/gui/kernel/qopenglcontext.cpp	2016-01-27 12:37:37.209660736 +0000
-+++ qtbase-5.1.1-patched/src/gui/kernel/qopenglcontext.cpp	2016-01-27 12:20:46.026079382 +0000
+--- qtbase-5.1.1-unpatched/src/gui/kernel/qopenglcontext.cpp	2016-03-18 11:16:22.960377000 +0000
++++ qtbase-5.1.1-patched/src/gui/kernel/qopenglcontext.cpp	2016-03-18 11:13:56.012377000 +0000
 @@ -671,6 +671,24 @@
      return funcs;
  }
@@ -2442,8 +2442,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      Returns the set of OpenGL extensions supported by this context.
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/gui/kernel/qopenglcontext.h qtbase-5.1.1-patched/src/gui/kernel/qopenglcontext.h
---- qtbase-5.1.1-unpatched/src/gui/kernel/qopenglcontext.h	2016-01-27 12:37:37.217660543 +0000
-+++ qtbase-5.1.1-patched/src/gui/kernel/qopenglcontext.h	2016-01-27 12:20:46.034079188 +0000
+--- qtbase-5.1.1-unpatched/src/gui/kernel/qopenglcontext.h	2016-03-18 11:16:22.960377000 +0000
++++ qtbase-5.1.1-patched/src/gui/kernel/qopenglcontext.h	2016-03-18 11:13:56.016377000 +0000
 @@ -189,6 +189,10 @@
      QSet<QByteArray> extensions() const;
      bool hasExtension(const QByteArray &extension) const;
@@ -2456,8 +2456,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      void aboutToBeDestroyed();
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/gui/kernel/qplatformopenglcontext.cpp qtbase-5.1.1-patched/src/gui/kernel/qplatformopenglcontext.cpp
---- qtbase-5.1.1-unpatched/src/gui/kernel/qplatformopenglcontext.cpp	2016-01-27 12:37:37.469654457 +0000
-+++ qtbase-5.1.1-patched/src/gui/kernel/qplatformopenglcontext.cpp	2016-01-27 12:20:46.318072331 +0000
+--- qtbase-5.1.1-unpatched/src/gui/kernel/qplatformopenglcontext.cpp	2016-03-18 11:16:22.964377000 +0000
++++ qtbase-5.1.1-patched/src/gui/kernel/qplatformopenglcontext.cpp	2016-03-18 11:13:56.052377000 +0000
 @@ -152,4 +152,10 @@
      return (majorOk && minorOk);
  }
@@ -2470,8 +2470,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +
  QT_END_NAMESPACE
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/gui/kernel/qplatformopenglcontext.h qtbase-5.1.1-patched/src/gui/kernel/qplatformopenglcontext.h
---- qtbase-5.1.1-unpatched/src/gui/kernel/qplatformopenglcontext.h	2016-01-27 12:37:37.477654265 +0000
-+++ qtbase-5.1.1-patched/src/gui/kernel/qplatformopenglcontext.h	2016-01-27 12:20:46.326072137 +0000
+--- qtbase-5.1.1-unpatched/src/gui/kernel/qplatformopenglcontext.h	2016-03-18 11:16:22.964377000 +0000
++++ qtbase-5.1.1-patched/src/gui/kernel/qplatformopenglcontext.h	2016-03-18 11:13:56.052377000 +0000
 @@ -85,6 +85,10 @@
  
      virtual QFunctionPointer getProcAddress(const QByteArray &procName) = 0;
@@ -2484,8 +2484,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
      static bool parseOpenGLVersion(const QByteArray &versionString, int &major, int &minor);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/gui/painting/qpaintengine_blitter.cpp qtbase-5.1.1-patched/src/gui/painting/qpaintengine_blitter.cpp
---- qtbase-5.1.1-unpatched/src/gui/painting/qpaintengine_blitter.cpp	2016-01-27 12:37:39.409607611 +0000
-+++ qtbase-5.1.1-patched/src/gui/painting/qpaintengine_blitter.cpp	2016-01-27 12:20:48.618016790 +0000
+--- qtbase-5.1.1-unpatched/src/gui/painting/qpaintengine_blitter.cpp	2016-03-18 11:16:23.000377000 +0000
++++ qtbase-5.1.1-patched/src/gui/painting/qpaintengine_blitter.cpp	2016-03-18 11:13:56.328377000 +0000
 @@ -245,7 +245,9 @@
          , pmData(p)
          , caps(pmData->blittable()->capabilities())
@@ -2556,8 +2556,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  {
      Q_D(QBlitterPaintEngine);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/gui/painting/qpaintengine_blitter_p.h qtbase-5.1.1-patched/src/gui/painting/qpaintengine_blitter_p.h
---- qtbase-5.1.1-unpatched/src/gui/painting/qpaintengine_blitter_p.h	2016-01-27 12:37:39.417607417 +0000
-+++ qtbase-5.1.1-patched/src/gui/painting/qpaintengine_blitter_p.h	2016-01-27 12:20:48.626016597 +0000
+--- qtbase-5.1.1-unpatched/src/gui/painting/qpaintengine_blitter_p.h	2016-03-18 11:16:23.000377000 +0000
++++ qtbase-5.1.1-patched/src/gui/painting/qpaintengine_blitter_p.h	2016-03-18 11:13:56.332377000 +0000
 @@ -62,6 +62,11 @@
      virtual bool begin(QPaintDevice *pdev);
      virtual bool end();
@@ -2571,8 +2571,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      virtual void fill(const QVectorPath &path, const QBrush &brush);
      virtual void fillRect(const QRectF &rect, const QBrush &brush);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/gui/text/qfontengine_ft.cpp qtbase-5.1.1-patched/src/gui/text/qfontengine_ft.cpp
---- qtbase-5.1.1-unpatched/src/gui/text/qfontengine_ft.cpp	2016-01-27 12:37:39.917595343 +0000
-+++ qtbase-5.1.1-patched/src/gui/text/qfontengine_ft.cpp	2016-01-27 12:20:49.222002204 +0000
+--- qtbase-5.1.1-unpatched/src/gui/text/qfontengine_ft.cpp	2016-03-18 11:16:23.012377000 +0000
++++ qtbase-5.1.1-patched/src/gui/text/qfontengine_ft.cpp	2016-03-18 11:13:56.404377000 +0000
 @@ -1609,6 +1609,10 @@
              g = loadGlyph(cacheEnabled ? &defaultGlyphSet : 0, glyphs->glyphs[i], 0, Format_None, true);
              glyphs->advances_x[i] = design ? QFixed::fromFixed(face->glyph->linearHoriAdvance >> 10)
@@ -2675,8 +2675,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
          unlockFace();
          return QFontEngine::alphaRGBMapForGlyph(g, subPixelPosition, t);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkconnectionchannel.cpp qtbase-5.1.1-patched/src/network/access/qhttpnetworkconnectionchannel.cpp
---- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkconnectionchannel.cpp	2016-01-27 12:37:40.657577474 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkconnectionchannel.cpp	2016-01-27 12:20:50.157979602 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkconnectionchannel.cpp	2016-03-18 11:16:23.024377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkconnectionchannel.cpp	2016-03-18 11:13:56.512377000 +0000
 @@ -395,6 +395,8 @@
      do {
          lastBytes = bytes;
@@ -2768,8 +2768,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
      // reset the reconnection attempts after we receive a complete reply.
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkconnection.cpp qtbase-5.1.1-patched/src/network/access/qhttpnetworkconnection.cpp
---- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkconnection.cpp	2016-01-27 12:37:40.641577860 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkconnection.cpp	2016-01-27 12:20:50.137980085 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkconnection.cpp	2016-03-18 11:16:23.024377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkconnection.cpp	2016-03-18 11:13:56.508377000 +0000
 @@ -68,7 +68,14 @@
  
  QT_BEGIN_NAMESPACE
@@ -2882,8 +2882,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  // only called from QHttpNetworkConnectionChannel::_q_proxyAuthenticationRequired, not
  // from QHttpNetworkConnectionChannel::handleAuthenticationChallenge
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkconnection_p.h qtbase-5.1.1-patched/src/network/access/qhttpnetworkconnection_p.h
---- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkconnection_p.h	2016-01-27 12:37:40.649577666 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkconnection_p.h	2016-01-27 12:20:50.145979892 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkconnection_p.h	2016-03-18 11:16:23.024377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkconnection_p.h	2016-03-18 11:13:56.508377000 +0000
 @@ -143,6 +143,12 @@
      Q_PRIVATE_SLOT(d_func(), void _q_connectDelayedChannel())
  };
@@ -2926,8 +2926,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  };
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkreply.cpp qtbase-5.1.1-patched/src/network/access/qhttpnetworkreply.cpp
---- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkreply.cpp	2016-01-27 12:37:40.689576701 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkreply.cpp	2016-01-27 12:20:50.205978444 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkreply.cpp	2016-03-18 11:16:23.024377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkreply.cpp	2016-03-18 11:13:56.516377000 +0000
 @@ -434,7 +434,10 @@
          }
  
@@ -2979,8 +2979,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      //        Status-Line = HTTP-Version SP Status-Code SP Reason-Phrase CRLF
      //        HTTP-Version   = "HTTP" "/" 1*DIGIT "." 1*DIGIT
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkreply_p.h qtbase-5.1.1-patched/src/network/access/qhttpnetworkreply_p.h
---- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkreply_p.h	2016-01-27 12:37:40.705576315 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkreply_p.h	2016-01-27 12:20:50.213978250 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qhttpnetworkreply_p.h	2016-03-18 11:16:23.024377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qhttpnetworkreply_p.h	2016-03-18 11:13:56.516377000 +0000
 @@ -147,6 +147,9 @@
  #endif
  
@@ -2992,8 +2992,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      void finished();
      void finishedWithError(QNetworkReply::NetworkError errorCode, const QString &detail = QString());
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qhttpthreaddelegate.cpp qtbase-5.1.1-patched/src/network/access/qhttpthreaddelegate.cpp
---- qtbase-5.1.1-unpatched/src/network/access/qhttpthreaddelegate.cpp	2016-01-27 12:37:40.725575831 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qhttpthreaddelegate.cpp	2016-01-27 12:20:50.241977574 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qhttpthreaddelegate.cpp	2016-03-18 11:16:23.024377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qhttpthreaddelegate.cpp	2016-03-18 11:13:56.520377000 +0000
 @@ -329,6 +329,10 @@
  
      connect(httpReply, SIGNAL(cacheCredentials(QHttpNetworkRequest,QAuthenticator*)),
@@ -3006,8 +3006,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  // This gets called from the user thread or by the synchronous HTTP timeout timer
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qhttpthreaddelegate_p.h qtbase-5.1.1-patched/src/network/access/qhttpthreaddelegate_p.h
---- qtbase-5.1.1-unpatched/src/network/access/qhttpthreaddelegate_p.h	2016-01-27 12:37:40.733575639 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qhttpthreaddelegate_p.h	2016-01-27 12:20:50.249977381 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qhttpthreaddelegate_p.h	2016-03-18 11:16:23.024377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qhttpthreaddelegate_p.h	2016-03-18 11:13:56.520377000 +0000
 @@ -144,6 +144,9 @@
      void downloadData(QByteArray);
      void error(QNetworkReply::NetworkError, const QString);
@@ -3019,8 +3019,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      // This are called via QueuedConnection from user thread
      void startRequest();
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qnetworkaccessmanager.cpp qtbase-5.1.1-patched/src/network/access/qnetworkaccessmanager.cpp
---- qtbase-5.1.1-unpatched/src/network/access/qnetworkaccessmanager.cpp	2016-01-27 12:37:40.853572740 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qnetworkaccessmanager.cpp	2016-01-27 12:20:50.405973613 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qnetworkaccessmanager.cpp	2016-03-18 11:16:23.028377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qnetworkaccessmanager.cpp	2016-03-18 11:13:56.540377000 +0000
 @@ -71,6 +71,12 @@
  
  #include "qthread.h"
@@ -3086,8 +3086,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  {
  #ifndef QT_NO_SSL
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qnetworkaccessmanager.h qtbase-5.1.1-patched/src/network/access/qnetworkaccessmanager.h
---- qtbase-5.1.1-unpatched/src/network/access/qnetworkaccessmanager.h	2016-01-27 12:37:40.861572548 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qnetworkaccessmanager.h	2016-01-27 12:20:50.413973420 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qnetworkaccessmanager.h	2016-03-18 11:16:23.028377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qnetworkaccessmanager.h	2016-03-18 11:13:56.540377000 +0000
 @@ -131,6 +131,9 @@
      void setNetworkAccessible(NetworkAccessibility accessible);
      NetworkAccessibility networkAccessible() const;
@@ -3119,8 +3119,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      Q_PRIVATE_SLOT(d_func(), void _q_replySslErrors(QList<QSslError>))
  #ifndef QT_NO_BEARERMANAGEMENT
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qnetworkaccessmanager_p.h qtbase-5.1.1-patched/src/network/access/qnetworkaccessmanager_p.h
---- qtbase-5.1.1-unpatched/src/network/access/qnetworkaccessmanager_p.h	2016-01-27 12:37:40.869572354 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qnetworkaccessmanager_p.h	2016-01-27 12:20:50.421973227 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qnetworkaccessmanager_p.h	2016-03-18 11:16:23.028377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qnetworkaccessmanager_p.h	2016-03-18 11:13:56.544377000 +0000
 @@ -90,6 +90,9 @@
      ~QNetworkAccessManagerPrivate();
  
@@ -3132,8 +3132,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      void _q_replySslErrors(const QList<QSslError> &errors);
      QNetworkReply *postProcess(QNetworkReply *reply);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qnetworkreply.h qtbase-5.1.1-patched/src/network/access/qnetworkreply.h
---- qtbase-5.1.1-unpatched/src/network/access/qnetworkreply.h	2016-01-27 12:37:40.957570229 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qnetworkreply.h	2016-01-27 12:20:50.529970619 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qnetworkreply.h	2016-03-18 11:16:23.028377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qnetworkreply.h	2016-03-18 11:13:56.556377000 +0000
 @@ -145,6 +145,9 @@
  
  Q_SIGNALS:
@@ -3145,8 +3145,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      void error(QNetworkReply::NetworkError);
  #ifndef QT_NO_SSL
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qnetworkreplyhttpimpl.cpp qtbase-5.1.1-patched/src/network/access/qnetworkreplyhttpimpl.cpp
---- qtbase-5.1.1-unpatched/src/network/access/qnetworkreplyhttpimpl.cpp	2016-01-27 12:37:41.001569166 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qnetworkreplyhttpimpl.cpp	2016-01-27 12:20:50.589969170 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qnetworkreplyhttpimpl.cpp	2016-03-18 11:16:23.028377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qnetworkreplyhttpimpl.cpp	2016-03-18 11:13:56.564377000 +0000
 @@ -607,19 +607,29 @@
      Q_Q(QNetworkReplyHttpImpl);
  
@@ -3363,8 +3363,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
      Q_Q(QNetworkReplyHttpImpl);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/access/qnetworkreplyhttpimpl_p.h qtbase-5.1.1-patched/src/network/access/qnetworkreplyhttpimpl_p.h
---- qtbase-5.1.1-unpatched/src/network/access/qnetworkreplyhttpimpl_p.h	2016-01-27 12:37:41.017568780 +0000
-+++ qtbase-5.1.1-patched/src/network/access/qnetworkreplyhttpimpl_p.h	2016-01-27 12:20:50.601968881 +0000
+--- qtbase-5.1.1-unpatched/src/network/access/qnetworkreplyhttpimpl_p.h	2016-03-18 11:16:23.028377000 +0000
++++ qtbase-5.1.1-patched/src/network/access/qnetworkreplyhttpimpl_p.h	2016-03-18 11:13:56.564377000 +0000
 @@ -111,6 +111,9 @@
      // From reply
      Q_PRIVATE_SLOT(d_func(), void replyDownloadData(QByteArray))
@@ -3419,8 +3419,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  };
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/kernel/qhostinfo.cpp qtbase-5.1.1-patched/src/network/kernel/qhostinfo.cpp
---- qtbase-5.1.1-unpatched/src/network/kernel/qhostinfo.cpp	2016-01-27 12:37:41.577555258 +0000
-+++ qtbase-5.1.1-patched/src/network/kernel/qhostinfo.cpp	2016-01-27 12:20:51.285952363 +0000
+--- qtbase-5.1.1-unpatched/src/network/kernel/qhostinfo.cpp	2016-03-18 11:16:23.036377000 +0000
++++ qtbase-5.1.1-patched/src/network/kernel/qhostinfo.cpp	2016-03-18 11:13:56.652377000 +0000
 @@ -689,7 +689,11 @@
      return QHostInfo();
  }
@@ -3448,8 +3448,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      QAbstractHostInfoLookupManager* manager = theHostInfoLookupManager();
      if (manager) {
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/kernel/qhostinfo_p.h qtbase-5.1.1-patched/src/network/kernel/qhostinfo_p.h
---- qtbase-5.1.1-unpatched/src/network/kernel/qhostinfo_p.h	2016-01-27 12:37:41.593554871 +0000
-+++ qtbase-5.1.1-patched/src/network/kernel/qhostinfo_p.h	2016-01-27 12:20:51.305951880 +0000
+--- qtbase-5.1.1-unpatched/src/network/kernel/qhostinfo_p.h	2016-03-18 11:16:23.036377000 +0000
++++ qtbase-5.1.1-patched/src/network/kernel/qhostinfo_p.h	2016-03-18 11:13:56.656377000 +0000
 @@ -123,8 +123,13 @@
  // These functions are outside of the QHostInfo class and strictly internal.
  // Do NOT use them outside of QAbstractSocket.
@@ -3467,8 +3467,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  class QHostInfoCache
  {
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/socket/qabstractsocket.cpp qtbase-5.1.1-patched/src/network/socket/qabstractsocket.cpp
---- qtbase-5.1.1-unpatched/src/network/socket/qabstractsocket.cpp	2016-01-27 12:37:41.761550814 +0000
-+++ qtbase-5.1.1-patched/src/network/socket/qabstractsocket.cpp	2016-01-27 12:20:51.525946568 +0000
+--- qtbase-5.1.1-unpatched/src/network/socket/qabstractsocket.cpp	2016-03-18 11:16:23.040377000 +0000
++++ qtbase-5.1.1-patched/src/network/socket/qabstractsocket.cpp	2016-03-18 11:13:56.680377000 +0000
 @@ -474,6 +474,7 @@
  #define QABSTRACTSOCKET_BUFFERSIZE 32768
  #endif
@@ -4334,8 +4334,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  #include "moc_qabstractsocket.cpp"
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/socket/qabstractsocket.h qtbase-5.1.1-patched/src/network/socket/qabstractsocket.h
---- qtbase-5.1.1-unpatched/src/network/socket/qabstractsocket.h	2016-01-27 12:37:41.769550621 +0000
-+++ qtbase-5.1.1-patched/src/network/socket/qabstractsocket.h	2016-01-27 12:20:51.537946278 +0000
+--- qtbase-5.1.1-unpatched/src/network/socket/qabstractsocket.h	2016-03-18 11:16:23.040377000 +0000
++++ qtbase-5.1.1-patched/src/network/socket/qabstractsocket.h	2016-03-18 11:13:56.680377000 +0000
 @@ -190,6 +190,8 @@
      QNetworkProxy proxy() const;
  #endif
@@ -4346,8 +4346,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      void hostFound();
      void connected();
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/socket/qabstractsocket_p.h qtbase-5.1.1-patched/src/network/socket/qabstractsocket_p.h
---- qtbase-5.1.1-unpatched/src/network/socket/qabstractsocket_p.h	2016-01-27 12:37:41.773550525 +0000
-+++ qtbase-5.1.1-patched/src/network/socket/qabstractsocket_p.h	2016-01-27 12:20:51.553945891 +0000
+--- qtbase-5.1.1-unpatched/src/network/socket/qabstractsocket_p.h	2016-03-18 11:16:23.040377000 +0000
++++ qtbase-5.1.1-patched/src/network/socket/qabstractsocket_p.h	2016-03-18 11:13:56.680377000 +0000
 @@ -167,6 +167,12 @@
      static void pauseSocketNotifiers(QAbstractSocket*);
      static void resumeSocketNotifiers(QAbstractSocket*);
@@ -4362,8 +4362,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  QT_END_NAMESPACE
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/network/ssl/qsslsocket_openssl.cpp qtbase-5.1.1-patched/src/network/ssl/qsslsocket_openssl.cpp
---- qtbase-5.1.1-unpatched/src/network/ssl/qsslsocket_openssl.cpp	2016-01-27 12:37:42.233539417 +0000
-+++ qtbase-5.1.1-patched/src/network/ssl/qsslsocket_openssl.cpp	2016-01-27 12:20:52.137931789 +0000
+--- qtbase-5.1.1-unpatched/src/network/ssl/qsslsocket_openssl.cpp	2016-03-18 11:16:23.044377000 +0000
++++ qtbase-5.1.1-patched/src/network/ssl/qsslsocket_openssl.cpp	2016-03-18 11:13:56.748377000 +0000
 @@ -530,15 +530,23 @@
      for (int a = 0; a < dirs.count(); ++a) {
          QDirIterator iterator(QLatin1String(dirs.at(a)), symLinkFilter, QDir::Files);
@@ -4391,8 +4391,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      //Enabled for fetching additional root certs from windows update on windows 6+
      //This flag is set false by setDefaultCaCertificates() indicating the app uses
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/opengl/gl2paintengineex/qpaintengineex_opengl2.cpp qtbase-5.1.1-patched/src/opengl/gl2paintengineex/qpaintengineex_opengl2.cpp
---- qtbase-5.1.1-unpatched/src/opengl/gl2paintengineex/qpaintengineex_opengl2.cpp	2016-01-27 12:37:42.473533621 +0000
-+++ qtbase-5.1.1-patched/src/opengl/gl2paintengineex/qpaintengineex_opengl2.cpp	2016-01-27 12:20:52.437924544 +0000
+--- qtbase-5.1.1-unpatched/src/opengl/gl2paintengineex/qpaintengineex_opengl2.cpp	2016-03-18 11:16:23.048377000 +0000
++++ qtbase-5.1.1-patched/src/opengl/gl2paintengineex/qpaintengineex_opengl2.cpp	2016-03-18 11:13:56.784377000 +0000
 @@ -132,8 +132,18 @@
          glTexParameteri(target, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
          glTexParameteri(target, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
@@ -4427,8 +4427,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #if defined(QT_OPENGL_DRAWCACHEDGLYPHS_INDEX_ARRAY_VBO)
              glDrawElements(GL_TRIANGLE_STRIP, 6 * numGlyphs, GL_UNSIGNED_SHORT, 0);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/opengl/gl2paintengineex/qtextureglyphcache_gl.cpp qtbase-5.1.1-patched/src/opengl/gl2paintengineex/qtextureglyphcache_gl.cpp
---- qtbase-5.1.1-unpatched/src/opengl/gl2paintengineex/qtextureglyphcache_gl.cpp	2016-01-27 12:37:42.497533041 +0000
-+++ qtbase-5.1.1-patched/src/opengl/gl2paintengineex/qtextureglyphcache_gl.cpp	2016-01-27 12:20:52.461923965 +0000
+--- qtbase-5.1.1-unpatched/src/opengl/gl2paintengineex/qtextureglyphcache_gl.cpp	2016-03-18 11:16:23.048377000 +0000
++++ qtbase-5.1.1-patched/src/opengl/gl2paintengineex/qtextureglyphcache_gl.cpp	2016-03-18 11:13:56.788377000 +0000
 @@ -85,6 +85,10 @@
      qDebug(" -> ~QGLTextureGlyphCache() %p.", this);
  #endif
@@ -4456,8 +4456,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
          pex->transferMode(BrushDrawingMode);
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/opengl/qgl.cpp qtbase-5.1.1-patched/src/opengl/qgl.cpp
---- qtbase-5.1.1-unpatched/src/opengl/qgl.cpp	2016-01-27 12:37:42.521532462 +0000
-+++ qtbase-5.1.1-patched/src/opengl/qgl.cpp	2016-01-27 12:20:52.497923096 +0000
+--- qtbase-5.1.1-unpatched/src/opengl/qgl.cpp	2016-03-18 11:16:23.048377000 +0000
++++ qtbase-5.1.1-patched/src/opengl/qgl.cpp	2016-03-18 11:13:56.792377000 +0000
 @@ -4679,6 +4679,17 @@
      d->glcx->drawTexture(point, textureId, textureTarget);
  }
@@ -4477,8 +4477,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  Q_OPENGL_EXPORT QPaintEngine* qt_qgl_paint_engine()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/opengl/qgl.h qtbase-5.1.1-patched/src/opengl/qgl.h
---- qtbase-5.1.1-unpatched/src/opengl/qgl.h	2016-01-27 12:37:42.529532269 +0000
-+++ qtbase-5.1.1-patched/src/opengl/qgl.h	2016-01-27 12:20:52.509922806 +0000
+--- qtbase-5.1.1-unpatched/src/opengl/qgl.h	2016-03-18 11:16:23.048377000 +0000
++++ qtbase-5.1.1-patched/src/opengl/qgl.h	2016-03-18 11:13:56.792377000 +0000
 @@ -306,6 +306,9 @@
      QColor overlayTransparentColor() const;
  
@@ -4501,8 +4501,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      virtual void updateGL();
      virtual void updateOverlayGL();
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/opengl/qgl_qpa.cpp qtbase-5.1.1-patched/src/opengl/qgl_qpa.cpp
---- qtbase-5.1.1-unpatched/src/opengl/qgl_qpa.cpp	2016-01-27 12:37:42.545531883 +0000
-+++ qtbase-5.1.1-patched/src/opengl/qgl_qpa.cpp	2016-01-27 12:20:52.529922323 +0000
+--- qtbase-5.1.1-unpatched/src/opengl/qgl_qpa.cpp	2016-03-18 11:16:23.052377000 +0000
++++ qtbase-5.1.1-patched/src/opengl/qgl_qpa.cpp	2016-03-18 11:13:56.796377000 +0000
 @@ -177,6 +177,15 @@
      return d->valid;
  }
@@ -4520,8 +4520,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  {
      Q_D(QGLContext);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/platformsupport/devicediscovery/qdevicediscovery_udev.cpp qtbase-5.1.1-patched/src/platformsupport/devicediscovery/qdevicediscovery_udev.cpp
---- qtbase-5.1.1-unpatched/src/platformsupport/devicediscovery/qdevicediscovery_udev.cpp	2016-01-27 12:37:42.829525024 +0000
-+++ qtbase-5.1.1-patched/src/platformsupport/devicediscovery/qdevicediscovery_udev.cpp	2016-01-27 12:20:52.869914113 +0000
+--- qtbase-5.1.1-unpatched/src/platformsupport/devicediscovery/qdevicediscovery_udev.cpp	2016-03-18 11:16:23.056377000 +0000
++++ qtbase-5.1.1-patched/src/platformsupport/devicediscovery/qdevicediscovery_udev.cpp	2016-03-18 11:13:56.840377000 +0000
 @@ -220,6 +220,13 @@
          return false;
  
@@ -4537,8 +4537,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
          QStringList val = QString::fromUtf8(capabilities_key).split(QString::fromUtf8(" "), QString::SkipEmptyParts);
          if (!val.isEmpty()) {
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/platformsupport/input/evdevkeyboard/qevdevkeyboard_defaultmap_p.h qtbase-5.1.1-patched/src/platformsupport/input/evdevkeyboard/qevdevkeyboard_defaultmap_p.h
---- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevkeyboard/qevdevkeyboard_defaultmap_p.h	2016-01-27 12:37:43.209515848 +0000
-+++ qtbase-5.1.1-patched/src/platformsupport/input/evdevkeyboard/qevdevkeyboard_defaultmap_p.h	2016-01-27 12:20:53.341902715 +0000
+--- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevkeyboard/qevdevkeyboard_defaultmap_p.h	2016-03-18 11:16:23.060377000 +0000
++++ qtbase-5.1.1-patched/src/platformsupport/input/evdevkeyboard/qevdevkeyboard_defaultmap_p.h	2016-03-18 11:13:56.904377000 +0000
 @@ -42,6 +42,11 @@
  #ifndef QEVDEVKEYBOARDHANDLER_DEFAULTMAP_P_H
  #define QEVDEVKEYBOARDHANDLER_DEFAULTMAP_P_H
@@ -4590,8 +4590,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  const QEvdevKeyboardMap::Composing QEvdevKeyboardHandler::s_keycompose_default[] = {
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler.cpp qtbase-5.1.1-patched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler.cpp
---- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler.cpp	2016-01-27 12:37:43.217515655 +0000
-+++ qtbase-5.1.1-patched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler.cpp	2016-01-27 12:20:53.353902426 +0000
+--- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler.cpp	2016-03-18 11:16:23.060377000 +0000
++++ qtbase-5.1.1-patched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler.cpp	2016-03-18 11:13:56.904377000 +0000
 @@ -80,9 +80,10 @@
          unloadKeymap();
  
@@ -4633,8 +4633,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  QEvdevKeyboardHandler::KeycodeAction QEvdevKeyboardHandler::processKeycode(quint16 keycode, bool pressed, bool autorepeat)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler_p.h qtbase-5.1.1-patched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler_p.h
---- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler_p.h	2016-01-27 12:37:43.225515461 +0000
-+++ qtbase-5.1.1-patched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler_p.h	2016-01-27 12:20:53.361902232 +0000
+--- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler_p.h	2016-03-18 11:16:23.060377000 +0000
++++ qtbase-5.1.1-patched/src/platformsupport/input/evdevkeyboard/qevdevkeyboardhandler_p.h	2016-03-18 11:13:56.904377000 +0000
 @@ -48,6 +48,10 @@
  
  QT_BEGIN_NAMESPACE
@@ -4658,8 +4658,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      static const QEvdevKeyboardMap::Composing s_keycompose_default[];
  };
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/platformsupport/input/evdevmouse/qevdevmousehandler.cpp qtbase-5.1.1-patched/src/platformsupport/input/evdevmouse/qevdevmousehandler.cpp
---- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevmouse/qevdevmousehandler.cpp	2016-01-27 12:37:43.257514689 +0000
-+++ qtbase-5.1.1-patched/src/platformsupport/input/evdevmouse/qevdevmousehandler.cpp	2016-01-27 12:20:53.401901266 +0000
+--- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevmouse/qevdevmousehandler.cpp	2016-03-18 11:16:23.064377000 +0000
++++ qtbase-5.1.1-patched/src/platformsupport/input/evdevmouse/qevdevmousehandler.cpp	2016-03-18 11:13:56.912377000 +0000
 @@ -94,7 +94,9 @@
  }
  
@@ -4700,8 +4700,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
                  qWarning("Could not read from input device: %s", strerror(errno));
                  return;
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/platformsupport/input/evdevmouse/qevdevmousehandler_p.h qtbase-5.1.1-patched/src/platformsupport/input/evdevmouse/qevdevmousehandler_p.h
---- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevmouse/qevdevmousehandler_p.h	2016-01-27 12:37:43.265514496 +0000
-+++ qtbase-5.1.1-patched/src/platformsupport/input/evdevmouse/qevdevmousehandler_p.h	2016-01-27 12:20:53.409901073 +0000
+--- qtbase-5.1.1-unpatched/src/platformsupport/input/evdevmouse/qevdevmousehandler_p.h	2016-03-18 11:16:23.064377000 +0000
++++ qtbase-5.1.1-patched/src/platformsupport/input/evdevmouse/qevdevmousehandler_p.h	2016-03-18 11:13:56.912377000 +0000
 @@ -70,7 +70,9 @@
  
      QString m_device;
@@ -4714,8 +4714,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      int m_prevx, m_prevy;
      bool m_compression;
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbconvenience.cpp qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbconvenience.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbconvenience.cpp	2016-01-27 12:37:45.961449392 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbconvenience.cpp	2016-01-27 12:20:56.649822834 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbconvenience.cpp	2016-03-18 11:16:23.088377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbconvenience.cpp	2016-03-18 11:13:57.328377000 +0000
 @@ -281,11 +281,29 @@
      insert(DIKS_CLEAR                 , Qt::Key_Clear);
      insert(DIKS_MENU                  , Qt::Key_Menu);
@@ -4747,8 +4747,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      insert(DIKS_FORWARD               , Qt::Key_Forward);
      insert(DIKS_VOLUME_UP             , Qt::Key_VolumeUp);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbinput.cpp qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbinput.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbinput.cpp	2016-01-27 12:37:46.029447751 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbinput.cpp	2016-01-27 12:20:56.725820998 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbinput.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbinput.cpp	2016-03-18 11:13:57.340377000 +0000
 @@ -89,6 +89,15 @@
  
      m_tlwMap.insert(id, platformWindow);
@@ -4766,8 +4766,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void QDirectFbInput::removeWindow(IDirectFBWindow *window)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbintegration.cpp qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbintegration.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbintegration.cpp	2016-01-27 12:37:46.041447461 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbintegration.cpp	2016-01-27 12:20:56.745820515 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbintegration.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbintegration.cpp	2016-03-18 11:13:57.340377000 +0000
 @@ -105,7 +105,9 @@
  void QDirectFbIntegration::initializeInput()
  {
@@ -4811,8 +4811,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +
  QT_END_NAMESPACE
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbintegration.h qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbintegration.h
---- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbintegration.h	2016-01-27 12:37:46.049447268 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbintegration.h	2016-01-27 12:20:56.753820322 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbintegration.h	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbintegration.h	2016-03-18 11:13:57.344377000 +0000
 @@ -46,6 +46,9 @@
  #include "qdirectfbscreen.h"
  
@@ -4847,8 +4847,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      virtual void initializeDirectFB();
      virtual void initializeScreen();
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbwindow.cpp qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbwindow.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbwindow.cpp	2016-01-27 12:37:46.077446591 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbwindow.cpp	2016-01-27 12:20:56.781819646 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/directfb/qdirectfbwindow.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/directfb/qdirectfbwindow.cpp	2016-03-18 11:13:57.348377000 +0000
 @@ -86,7 +86,9 @@
      if (result != DFB_OK)
          DirectFBError("QDirectFbWindow: failed to create window", result);
@@ -4871,8 +4871,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      } else {
          QDirectFBPointer<IDirectFBDisplayLayer> displayLayer;
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfsbackingstore.cpp qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfsbackingstore.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfsbackingstore.cpp	2016-01-27 12:37:46.145444950 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfsbackingstore.cpp	2016-01-27 12:20:56.873817425 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfsbackingstore.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfsbackingstore.cpp	2016-03-18 11:13:57.356377000 +0000
 @@ -56,14 +56,25 @@
      , m_context(new QOpenGLContext)
      , m_texture(0)
@@ -4983,8 +4983,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  QT_END_NAMESPACE
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfsbackingstore.h qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfsbackingstore.h
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfsbackingstore.h	2016-01-27 12:37:46.153444756 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfsbackingstore.h	2016-01-27 12:20:56.885817134 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfsbackingstore.h	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfsbackingstore.h	2016-03-18 11:13:57.360377000 +0000
 @@ -68,7 +68,9 @@
      void resize(const QSize &size, const QRegion &staticContents);
  
@@ -5008,8 +5008,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  QT_END_NAMESPACE
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfscontext.cpp qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfscontext.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfscontext.cpp	2016-01-27 12:37:46.161444563 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfscontext.cpp	2016-01-27 12:20:56.893816942 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfscontext.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfscontext.cpp	2016-03-18 11:13:57.360377000 +0000
 @@ -83,5 +83,28 @@
      QEGLPlatformContext::swapBuffers(surface);
  }
@@ -5040,8 +5040,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  QT_END_NAMESPACE
  
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfscontext.h qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfscontext.h
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfscontext.h	2016-01-27 12:37:46.173444273 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfscontext.h	2016-01-27 12:20:56.909816555 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfscontext.h	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfscontext.h	2016-03-18 11:13:57.360377000 +0000
 @@ -55,6 +55,9 @@
      bool makeCurrent(QPlatformSurface *surface);
      EGLSurface eglSurfaceForPlatformSurface(QPlatformSurface *surface);
@@ -5053,8 +5053,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  QT_END_NAMESPACE
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfscursor.cpp qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfscursor.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfscursor.cpp	2016-01-27 12:37:46.185443984 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfscursor.cpp	2016-01-27 12:20:56.917816362 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfscursor.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfscursor.cpp	2016-03-18 11:13:57.364377000 +0000
 @@ -328,7 +328,9 @@
      glVertexAttribPointer(m_vertexCoordEntry, 2, GL_FLOAT, GL_FALSE, 0, cursorCoordinates);
      glVertexAttribPointer(m_textureCoordEntry, 2, GL_FLOAT, GL_FALSE, 0, textureCoordinates);
@@ -5067,8 +5067,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      glEnable(GL_BLEND);
      glBlendFunc(GL_ONE, GL_ONE_MINUS_SRC_ALPHA);
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfshooks.h qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfshooks.h
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfshooks.h	2016-01-27 12:37:46.197443694 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfshooks.h	2016-01-27 12:20:56.945815686 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfshooks.h	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfshooks.h	2016-03-18 11:13:57.364377000 +0000
 @@ -72,7 +72,9 @@
      virtual QEglFSCursor *createCursor(QEglFSScreen *screen) const;
      virtual bool filterConfig(EGLDisplay display, EGLConfig config) const;
@@ -5081,8 +5081,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
      static QEglFSHooks *hooks()
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfshooks_stub.cpp qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfshooks_stub.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfshooks_stub.cpp	2016-01-27 12:37:46.205443501 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfshooks_stub.cpp	2016-01-27 12:20:56.953815492 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfshooks_stub.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfshooks_stub.cpp	2016-03-18 11:13:57.368377000 +0000
 @@ -269,6 +269,13 @@
  #endif
  }
@@ -5098,8 +5098,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  QEglFSHooks stubHooks;
  #endif
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfshooks_x11.cpp qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfshooks_x11.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfshooks_x11.cpp	2016-01-27 12:37:46.217443211 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfshooks_x11.cpp	2016-01-27 12:20:56.961815299 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfshooks_x11.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfshooks_x11.cpp	2016-03-18 11:13:57.368377000 +0000
 @@ -88,6 +88,10 @@
  };
  
@@ -5158,8 +5158,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  bool QEglFSX11Hooks::hasCapability(QPlatformIntegration::Capability cap) const
  {
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfsintegration.cpp qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfsintegration.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfsintegration.cpp	2016-01-27 12:37:46.221443115 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfsintegration.cpp	2016-01-27 12:20:56.969815106 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfsintegration.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfsintegration.cpp	2016-03-18 11:13:57.368377000 +0000
 @@ -197,7 +197,14 @@
      if (lowerCaseResource == "egldisplay")
          return static_cast<QEglFSScreen *>(mScreen)->display();
@@ -5177,8 +5177,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  void *QEglFSIntegration::nativeResourceForContext(const QByteArray &resource, QOpenGLContext *context)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfswindow.cpp qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfswindow.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfswindow.cpp	2016-01-27 12:37:46.253442341 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfswindow.cpp	2016-01-27 12:20:57.013814043 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfswindow.cpp	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfswindow.cpp	2016-03-18 11:13:57.372377000 +0000
 @@ -47,6 +47,20 @@
  
  #include <QtDebug>
@@ -5306,8 +5306,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +
  QT_END_NAMESPACE
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfswindow.h qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfswindow.h
---- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfswindow.h	2016-01-27 12:37:46.261442149 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfswindow.h	2016-01-27 12:20:57.021813851 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/eglfs/qeglfswindow.h	2016-03-18 11:16:23.092377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/eglfs/qeglfswindow.h	2016-03-18 11:13:57.376377000 +0000
 @@ -59,7 +59,9 @@
      void setWindowState(Qt::WindowState state);
      WId winId() const;
@@ -5331,8 +5331,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  protected:
      EGLSurface m_surface;
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/plugins/platforms/xcb/qxcbkeyboard.cpp qtbase-5.1.1-patched/src/plugins/platforms/xcb/qxcbkeyboard.cpp
---- qtbase-5.1.1-unpatched/src/plugins/platforms/xcb/qxcbkeyboard.cpp	2016-01-27 12:37:48.673383904 +0000
-+++ qtbase-5.1.1-patched/src/plugins/platforms/xcb/qxcbkeyboard.cpp	2016-01-27 12:20:59.757747781 +0000
+--- qtbase-5.1.1-unpatched/src/plugins/platforms/xcb/qxcbkeyboard.cpp	2016-03-18 11:16:23.116377000 +0000
++++ qtbase-5.1.1-patched/src/plugins/platforms/xcb/qxcbkeyboard.cpp	2016-03-18 11:13:57.716377000 +0000
 @@ -243,6 +243,12 @@
  #define XF86XK_Select              0x1008FFA0
  #define XF86XK_View                0x1008FFA1
@@ -5360,8 +5360,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
      XF86XK_Suspend,             Qt::Key_Suspend,
      XF86XK_Hibernate,           Qt::Key_Hibernate,
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/src.pro qtbase-5.1.1-patched/src/src.pro
---- qtbase-5.1.1-unpatched/src/src.pro	2016-01-27 12:37:51.153324017 +0000
-+++ qtbase-5.1.1-patched/src/src.pro	2016-01-27 12:21:02.797674372 +0000
+--- qtbase-5.1.1-unpatched/src/src.pro	2016-03-18 11:16:23.140377000 +0000
++++ qtbase-5.1.1-patched/src/src.pro	2016-03-18 11:13:58.044377000 +0000
 @@ -128,7 +128,9 @@
              SUBDIRS += src_opengl
              src_plugins.depends += src_opengl
@@ -5374,8 +5374,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
              src_plugins.depends += src_printsupport
          }
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/graphicsview/qgraphicsscene.cpp qtbase-5.1.1-patched/src/widgets/graphicsview/qgraphicsscene.cpp
---- qtbase-5.1.1-unpatched/src/widgets/graphicsview/qgraphicsscene.cpp	2016-01-27 12:37:59.021134020 +0000
-+++ qtbase-5.1.1-patched/src/widgets/graphicsview/qgraphicsscene.cpp	2016-01-27 12:21:12.497440136 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/graphicsview/qgraphicsscene.cpp	2016-03-18 11:16:23.240377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/graphicsview/qgraphicsscene.cpp	2016-03-18 11:13:59.204377000 +0000
 @@ -471,7 +471,9 @@
      processDirtyItemsEmitted = false;
  
@@ -5388,8 +5388,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
          // The growingItemsBoundingRect is updated in _q_emitUpdated.
          for (int i = 0; i < topLevelItems.size(); ++i)
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/itemviews/qitemdelegate.cpp qtbase-5.1.1-patched/src/widgets/itemviews/qitemdelegate.cpp
---- qtbase-5.1.1-unpatched/src/widgets/itemviews/qitemdelegate.cpp	2016-01-27 12:37:59.437123975 +0000
-+++ qtbase-5.1.1-patched/src/widgets/itemviews/qitemdelegate.cpp	2016-01-27 12:21:12.989428255 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/itemviews/qitemdelegate.cpp	2016-03-18 11:16:23.248377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/itemviews/qitemdelegate.cpp	2016-03-18 11:13:59.268377000 +0000
 @@ -392,11 +392,17 @@
  #ifndef QT_NO_LINEEDIT
      if (QLineEdit *e = qobject_cast<QLineEdit*>(editor)) {
@@ -5409,8 +5409,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
          }
      }
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/itemviews/qstyleditemdelegate.cpp qtbase-5.1.1-patched/src/widgets/itemviews/qstyleditemdelegate.cpp
---- qtbase-5.1.1-unpatched/src/widgets/itemviews/qstyleditemdelegate.cpp	2016-01-27 12:37:59.529121753 +0000
-+++ qtbase-5.1.1-patched/src/widgets/itemviews/qstyleditemdelegate.cpp	2016-01-27 12:21:13.097425647 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/itemviews/qstyleditemdelegate.cpp	2016-03-18 11:16:23.248377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/itemviews/qstyleditemdelegate.cpp	2016-03-18 11:13:59.280377000 +0000
 @@ -112,11 +112,17 @@
  #ifndef QT_NO_LINEEDIT
      if (QLineEdit *e = qobject_cast<QLineEdit*>(editor)) {
@@ -5430,8 +5430,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
          }
      }
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/styles/qcommonstyle.cpp qtbase-5.1.1-patched/src/widgets/styles/qcommonstyle.cpp
---- qtbase-5.1.1-unpatched/src/widgets/styles/qcommonstyle.cpp	2016-01-27 12:38:01.449075389 +0000
-+++ qtbase-5.1.1-patched/src/widgets/styles/qcommonstyle.cpp	2016-01-27 12:21:15.337371555 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/styles/qcommonstyle.cpp	2016-03-18 11:16:23.272377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/styles/qcommonstyle.cpp	2016-03-18 11:13:59.568377000 +0000
 @@ -1132,6 +1132,9 @@
  }
  #endif //QT_NO_TABBAR
@@ -5453,8 +5453,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  /*!
    \reimp
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/styles/qcommonstyle.h qtbase-5.1.1-patched/src/widgets/styles/qcommonstyle.h
---- qtbase-5.1.1-unpatched/src/widgets/styles/qcommonstyle.h	2016-01-27 12:38:01.457075195 +0000
-+++ qtbase-5.1.1-patched/src/widgets/styles/qcommonstyle.h	2016-01-27 12:21:15.349371266 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/styles/qcommonstyle.h	2016-03-18 11:16:23.272377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/styles/qcommonstyle.h	2016-03-18 11:13:59.568377000 +0000
 @@ -98,7 +98,13 @@
  private:
      Q_DECLARE_PRIVATE(QCommonStyle)
@@ -5470,8 +5470,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  QT_END_NAMESPACE
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/styles/qcommonstyle_p.h qtbase-5.1.1-patched/src/widgets/styles/qcommonstyle_p.h
---- qtbase-5.1.1-unpatched/src/widgets/styles/qcommonstyle_p.h	2016-01-27 12:38:01.465075003 +0000
-+++ qtbase-5.1.1-patched/src/widgets/styles/qcommonstyle_p.h	2016-01-27 12:21:15.357371072 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/styles/qcommonstyle_p.h	2016-03-18 11:16:23.272377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/styles/qcommonstyle_p.h	2016-03-18 11:13:59.568377000 +0000
 @@ -77,7 +77,13 @@
  
      ~QCommonStylePrivate()
@@ -5507,8 +5507,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  QT_END_NAMESPACE
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/styles/qstyleanimation.cpp qtbase-5.1.1-patched/src/widgets/styles/qstyleanimation.cpp
---- qtbase-5.1.1-unpatched/src/widgets/styles/qstyleanimation.cpp	2016-01-27 12:38:01.749068144 +0000
-+++ qtbase-5.1.1-patched/src/widgets/styles/qstyleanimation.cpp	2016-01-27 12:21:15.649364021 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/styles/qstyleanimation.cpp	2016-03-18 11:16:23.276377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/styles/qstyleanimation.cpp	2016-03-18 11:13:59.604377000 +0000
 @@ -44,6 +44,9 @@
  #include <qwidget.h>
  #include <qevent.h>
@@ -5528,8 +5528,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +#endif // QT_NO_ANIMATION
 +//COMCAST MODIFICATION END [RNG150]
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/styles/qstyleanimation_p.h qtbase-5.1.1-patched/src/widgets/styles/qstyleanimation_p.h
---- qtbase-5.1.1-unpatched/src/widgets/styles/qstyleanimation_p.h	2016-01-27 12:38:01.753068047 +0000
-+++ qtbase-5.1.1-patched/src/widgets/styles/qstyleanimation_p.h	2016-01-27 12:21:15.657363829 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/styles/qstyleanimation_p.h	2016-03-18 11:16:23.276377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/styles/qstyleanimation_p.h	2016-03-18 11:13:59.604377000 +0000
 @@ -46,6 +46,9 @@
  #include "qdatetime.h"
  #include "qimage.h"
@@ -5549,8 +5549,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +//COMCAST MODIFICATION END [RNG150]
  #endif // QSTYLEANIMATION_P_H
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/styles/qwindowsstyle.cpp qtbase-5.1.1-patched/src/widgets/styles/qwindowsstyle.cpp
---- qtbase-5.1.1-unpatched/src/widgets/styles/qwindowsstyle.cpp	2016-01-27 12:38:01.949063315 +0000
-+++ qtbase-5.1.1-patched/src/widgets/styles/qwindowsstyle.cpp	2016-01-27 12:21:15.873358612 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/styles/qwindowsstyle.cpp	2016-03-18 11:16:23.280377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/styles/qwindowsstyle.cpp	2016-03-18 11:13:59.632377000 +0000
 @@ -1657,6 +1657,9 @@
  
  #endif // QT_NO_TOOLBAR
@@ -5572,8 +5572,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #ifndef QT_NO_DOCKWIDGET
      case CE_DockWidgetTitle:
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/widgets/widgets.pro qtbase-5.1.1-patched/src/widgets/widgets.pro
---- qtbase-5.1.1-unpatched/src/widgets/widgets.pro	2016-01-27 12:38:02.317054429 +0000
-+++ qtbase-5.1.1-patched/src/widgets/widgets.pro	2016-01-27 12:21:16.285348664 +0000
+--- qtbase-5.1.1-unpatched/src/widgets/widgets.pro	2016-03-18 11:16:23.288377000 +0000
++++ qtbase-5.1.1-patched/src/widgets/widgets.pro	2016-03-18 11:13:59.680377000 +0000
 @@ -10,6 +10,8 @@
  MODULE_PLUGIN_TYPES = \
      accessible

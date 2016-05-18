@@ -1794,8 +1794,8 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  MODULE_VERSION = $$QT_VERSION
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/qtbase.pro qtbase-5.1.1-patched/qtbase.pro
 --- qtbase-5.1.1-unpatched/qtbase.pro	2016-03-18 11:16:22.576377000 +0000
-+++ qtbase-5.1.1-patched/qtbase.pro	2016-03-18 11:13:52.160377000 +0000
-@@ -111,6 +111,22 @@
++++ qtbase-5.1.1-patched/qtbase.pro	2016-05-18 09:06:57.611480000 +0100
+@@ -111,6 +111,15 @@
  mkspecs.files -= $$PWD/mkspecs/modules
  INSTALLS += mkspecs
  
@@ -1807,13 +1807,6 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +    INSTALLS += platform_mkspecs
 +}
 +#COMCAST MODIFICATION END [PLATFORM]
-+
-+#CA Root Certificates bundle
-+exists($$PWD/lib/cacert.pem) {
-+    cacert.path = $$[QT_INSTALL_LIBS]
-+    cacert.files = $$PWD/lib/cacert.pem
-+    INSTALLS += cacert
-+}
 +
  global_docs.files = $$PWD/doc/global
  global_docs.path = $$[QT_INSTALL_DOCS]

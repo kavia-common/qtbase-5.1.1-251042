@@ -1813,7 +1813,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  INSTALLS += global_docs
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/corelib/global/qconfig-minimal.h qtbase-5.1.1-patched/src/corelib/global/qconfig-minimal.h
 --- qtbase-5.1.1-unpatched/src/corelib/global/qconfig-minimal.h	2017-02-13 10:22:17.407987764 +0000
-+++ qtbase-5.1.1-patched/src/corelib/global/qconfig-minimal.h	2017-02-13 10:17:49.790903879 +0000
++++ qtbase-5.1.1-patched/src/corelib/global/qconfig-minimal.h	2017-06-29 11:16:03.986491582 +0100
 @@ -41,10 +41,14 @@
  
  /* Data structures */
@@ -1916,7 +1916,51 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  #ifndef QT_NO_DATAWIDGETMAPPER
  #  define QT_NO_DATAWIDGETMAPPER
-@@ -205,10 +229,14 @@
+@@ -179,36 +203,52 @@
+ #  define QT_NO_COLUMNVIEW
+ #endif
+ #ifndef QT_NO_PROXYMODEL
+-#  define QT_NO_PROXYMODEL
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_PROXYMODEL
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_SORTFILTERPROXYMODEL
+-#  define QT_NO_SORTFILTERPROXYMODEL
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_SORTFILTERPROXYMODEL
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_STANDARDITEMMODEL
+-#  define QT_NO_STANDARDITEMMODEL
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_STANDARDITEMMODEL
++//COMCAST MODIFICATION END [RNG150]
+ #endif
+ #ifndef QT_NO_STRINGLISTMODEL
+ #  define QT_NO_STRINGLISTMODEL
+ #endif
+ #ifndef QT_NO_TABLEVIEW
+-#  define QT_NO_TABLEVIEW
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_TABLEVIEW
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_TREEVIEW
+-#  define QT_NO_TREEVIEW
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_TREEVIEW
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ 
+ /* Kernel */
+ #ifndef QT_NO_ACTION
+-#  define QT_NO_ACTION
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_ACTION
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_CLIPBOARD
  #  define QT_NO_CLIPBOARD
  #endif
  #ifndef QT_NO_CSSPARSER
@@ -1933,7 +1977,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  #ifndef QT_NO_DRAGANDDROP
  #  define QT_NO_DRAGANDDROP
-@@ -217,7 +245,9 @@
+@@ -217,7 +257,9 @@
  #  define QT_NO_EFFECTS
  #endif
  #ifndef QT_NO_PROPERTIES
@@ -1944,7 +1988,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  #ifndef QT_NO_SESSIONMANAGER
  #  define QT_NO_SESSIONMANAGER
-@@ -238,22 +268,32 @@
+@@ -238,22 +280,32 @@
  #  define QT_NO_TABLETEVENT
  #endif
  #ifndef QT_NO_TEXTHTMLPARSER
@@ -1982,7 +2026,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  
  /* Networking */
-@@ -261,13 +301,19 @@
+@@ -261,19 +313,27 @@
  #  define QT_NO_COP
  #endif
  #ifndef QT_NO_HOSTINFO
@@ -2005,7 +2049,16 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  #ifndef QT_NO_SOCKS5
  #  define QT_NO_SOCKS5
-@@ -281,6 +327,11 @@
+ #endif
+ #ifndef QT_NO_UDPSOCKET
+-#  define QT_NO_UDPSOCKET
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_UDPSOCKET
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_URLINFO
+ #  define QT_NO_URLINFO
+@@ -281,10 +341,17 @@
  #ifndef QT_NO_FTP
  #  define QT_NO_FTP
  #endif
@@ -2017,7 +2070,14 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  
  /* Painting */
  #ifndef QT_NO_COLORNAMES
-@@ -377,7 +428,9 @@
+-#  define QT_NO_COLORNAMES
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_COLORNAMES
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_DIRECTPAINTER
+ #  define QT_NO_DIRECTPAINTER
+@@ -377,7 +444,9 @@
  #  define QT_NO_STYLE_FUSION
  #endif
  #ifndef QT_NO_STYLE_STYLESHEET
@@ -2028,7 +2088,7 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  #ifndef QT_NO_STYLE_WINDOWSCE
  #  define QT_NO_STYLE_WINDOWSCE
-@@ -400,7 +453,9 @@
+@@ -400,7 +469,9 @@
  #  define QT_NO_COMPLETER
  #endif
  #ifndef QT_NO_DESKTOPSERVICES
@@ -2039,7 +2099,18 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  #ifndef QT_NO_SCRIPT
  #  define QT_NO_SCRIPT
-@@ -435,7 +490,9 @@
+@@ -426,7 +497,9 @@
+ 
+ /* Widgets */
+ #ifndef QT_NO_GROUPBOX
+-#  define QT_NO_GROUPBOX
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_GROUPBOX
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_BUTTONGROUP
+ #  define QT_NO_BUTTONGROUP
+@@ -435,7 +508,9 @@
  #  define QT_NO_LCDNUMBER
  #endif
  #ifndef QT_NO_LINEEDIT
@@ -2050,7 +2121,18 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  #ifndef QT_NO_COMBOBOX
  #  define QT_NO_COMBOBOX
-@@ -480,7 +537,9 @@
+@@ -444,7 +519,9 @@
+ #  define QT_NO_FONTCOMBOBOX
+ #endif
+ #ifndef QT_NO_SPINBOX
+-#  define QT_NO_SPINBOX
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_SPINBOX
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_CALENDARWIDGET
+ #  define QT_NO_CALENDARWIDGET
+@@ -480,10 +557,14 @@
  #  define QT_NO_RESIZEHANDLER
  #endif
  #ifndef QT_NO_RUBBERBAND
@@ -2060,8 +2142,14 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
 +//COMCAST MODIFICATION END [RNG150]
  #endif
  #ifndef QT_NO_SPLITTER
- #  define QT_NO_SPLITTER
-@@ -492,19 +551,27 @@
+-#  define QT_NO_SPLITTER
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_SPLITTER
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_SIGNALMAPPER
+ #  define QT_NO_SIGNALMAPPER
+@@ -492,28 +573,40 @@
  #  define QT_NO_SIZEGRIP
  #endif
  #ifndef QT_NO_SLIDER
@@ -2093,6 +2181,81 @@ diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeL
  #endif
  #ifndef QT_NO_PRINTPREVIEWWIDGET
  #  define QT_NO_PRINTPREVIEWWIDGET
+ #endif
+ #ifndef QT_NO_MDIAREA
+-#  define QT_NO_MDIAREA
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_MDIAREA
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_TEXTEDIT
+-#  define QT_NO_TEXTEDIT
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_TEXTEDIT
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_SYNTAXHIGHLIGHTER
+ #  define QT_NO_SYNTAXHIGHLIGHTER
+@@ -522,16 +615,22 @@
+ #  define QT_NO_TEXTBROWSER
+ #endif
+ #ifndef QT_NO_SPINWIDGET
+-#  define QT_NO_SPINWIDGET
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_SPINWIDGET
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_SPLASHSCREEN
+ #  define QT_NO_SPLASHSCREEN
+ #endif
+ #ifndef QT_NO_STACKEDWIDGET
+-#  define QT_NO_STACKEDWIDGET
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_STACKEDWIDGET
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_TABWIDGET
+-#  define QT_NO_TABWIDGET
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_TABWIDGET
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_STATUSBAR
+ #  define QT_NO_STATUSBAR
+@@ -543,13 +642,19 @@
+ #  define QT_NO_TABLEWIDGET
+ #endif
+ #ifndef QT_NO_TOOLBUTTON
+-#  define QT_NO_TOOLBUTTON
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_TOOLBUTTON
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_TABBAR
+-#  define QT_NO_TABBAR
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_TABBAR
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_TOOLBOX
+-#  define QT_NO_TOOLBOX
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_TOOLBOX
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ #ifndef QT_NO_WHATSTHIS
+ #  define QT_NO_WHATSTHIS
+@@ -561,7 +666,9 @@
+ #  define QT_NO_TREEWIDGET
+ #endif
+ #ifndef QT_NO_VALIDATOR
+-#  define QT_NO_VALIDATOR
++//COMCAST MODIFICATION BEGIN [RNG150]
++//#  define QT_NO_VALIDATOR
++//COMCAST MODIFICATION BEGIN [RNG150]
+ #endif
+ 
+ /* Windows */
 diff -aNurdw --binary '--exclude=.git*' '--exclude=.DEPS.git' '--exclude=ChangeLog*' '--exclude=cacert.pem' '--exclude=a.a' '--exclude=b.a' '--exclude=c.a' '--exclude=d.a' '--exclude=e.a' '--exclude=f.a' '--exclude=*.zip' '--exclude=*.vcproj' '--exclude=*.xcodeproj' '--exclude=elftest' '--exclude=xmlconf*.htm' '--exclude=library_path' '--exclude=NormalizationTest.txt' '--exclude=fromlatin1.cpp' '--exclude=UnicodeData.txt' '--exclude=unifont_160_50.qpf' '--exclude=syncqt' qtbase-5.1.1-unpatched/src/corelib/global/qnamespace.h qtbase-5.1.1-patched/src/corelib/global/qnamespace.h
 --- qtbase-5.1.1-unpatched/src/corelib/global/qnamespace.h	2017-02-13 10:22:17.411987722 +0000
 +++ qtbase-5.1.1-patched/src/corelib/global/qnamespace.h	2017-02-13 10:17:49.842903302 +0000

@@ -1,3 +1,13 @@
+This repository contains a patch file consisting of changes to be applied to the
+vanilla 5.1.1 opensourced version of QtBase.  These changes are either
+backports from a later version of QtBase, or original modifications.
+Individual changes are licensed the same as the file being patched or, for
+new files, according to the header included in the individual change.
+
+QtBase is licensed under the following licenses; consult the opensourced code
+to see what licensing applies for specific files.
+
+
 Copyright (C) 2013 Digia Plc and/or its subsidiary(-ies).
 Copyright (C) 2013 Intel Corporation.
 
@@ -68,7 +78,7 @@ modified by someone else and passed on, the recipients should know
 that what they have is not the original version, so that the original
 author's reputation will not be affected by problems that might be
 introduced by others.
-
+
   Finally, software patents pose a constant threat to the existence of
 any free program.  We wish to make sure that a company cannot
 effectively restrict the users of a free program by obtaining a
@@ -1247,3 +1257,4 @@ BSD 3-clause License
  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
 
 -------------------------------------------------------------------------------
+
